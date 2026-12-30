@@ -1,0 +1,1251 @@
+model,ticker,window,h,block,n,time_s,source,device,linked_to_kept,note,first_origin_index,source_label
+lstm,AAPL,primary,1,0,50,276.07602368300013,run_record,cuda,yes,,3016,measured: run record
+lstm,AAPL,primary,1,50,50,293.2862569999997,run_record,cuda,yes,,3066,measured: run record
+lstm,AAPL,primary,1,100,50,310.09931434100054,run_record,cuda,yes,,3116,measured: run record
+lstm,AAPL,primary,1,150,50,297.9297617960001,run_record,cuda,yes,,3166,measured: run record
+lstm,AAPL,primary,1,200,50,326.9368602020004,run_record,cuda,yes,,3216,measured: run record
+lstm,AAPL,primary,1,250,50,271.1783740739993,run_record,cuda,yes,,3266,measured: run record
+lstm,AAPL,primary,1,300,50,181.20387509800003,run_record,cuda,yes,,3316,measured: run record
+lstm,AAPL,primary,1,350,50,122.06151754500024,run_record,cuda,yes,,3366,measured: run record
+lstm,AAPL,primary,1,400,50,166.78903868900034,run_record,cuda,yes,,3416,measured: run record
+lstm,AAPL,primary,1,450,50,1937.800162011,run_record,cpu,single_copy,,3466,measured: run record
+lstm,AAPL,primary,1,500,50,297.53513919700026,run_record,cuda,single_copy,,3516,measured: run record
+lstm,AAPL,primary,1,550,50,284.41194533299995,run_record,cuda,single_copy,,3566,measured: run record
+lstm,AAPL,primary,1,600,50,317.2559055809997,run_record,cuda,single_copy,,3616,measured: run record
+lstm,AAPL,primary,1,650,50,286.1505371360004,run_record,cuda,single_copy,,3666,measured: run record
+lstm,AAPL,primary,1,700,50,311.09365627199986,run_record,cuda,single_copy,,3716,measured: run record
+lstm,AAPL,primary,1,750,5,27.69113035800001,run_record,cuda,single_copy,,3766,measured: run record
+lstm,MSFT,primary,1,0,50,306.555938439,run_record,cuda,yes,,3016,measured: run record
+lstm,MSFT,primary,1,50,50,285.480997518,run_record,cuda,yes,,3066,measured: run record
+lstm,MSFT,primary,1,100,50,289.83147280799994,run_record,cuda,yes,,3116,measured: run record
+lstm,MSFT,primary,1,150,50,270.9346835429999,run_record,cuda,yes,,3166,measured: run record
+lstm,MSFT,primary,1,200,50,307.0246765930001,run_record,cuda,yes,,3216,measured: run record
+lstm,MSFT,primary,1,250,50,299.2969018640001,run_record,cuda,yes,,3266,measured: run record
+lstm,MSFT,primary,1,300,50,290.27891302100033,run_record,cuda,yes,,3316,measured: run record
+lstm,MSFT,primary,1,350,50,268.6236428879997,run_record,cuda,yes,,3366,measured: run record
+lstm,MSFT,primary,1,400,50,405.0581566259998,run_record,cuda,yes,,3416,measured: run record
+lstm,MSFT,primary,1,450,50,390.4062517909997,run_record,cuda,yes,,3466,measured: run record
+lstm,MSFT,primary,1,500,50,394.689838905,run_record,cuda,yes,,3516,measured: run record
+lstm,MSFT,primary,1,550,50,360.64144801,run_record,cuda,yes,,3566,measured: run record
+lstm,MSFT,primary,1,600,50,314.851530016,run_record,cuda,yes,,3616,measured: run record
+lstm,MSFT,primary,1,650,50,320.845773088,run_record,cuda,yes,,3666,measured: run record
+lstm,MSFT,primary,1,700,50,320.60676267100007,run_record,cuda,yes,,3716,measured: run record
+lstm,MSFT,primary,1,750,5,49.38269702899993,run_record,cuda,yes,,3766,measured: run record
+lstm,AMZN,primary,1,0,50,2113.0878545979995,run_record,cuda,single_copy,,3016,measured: run record
+lstm,AMZN,primary,1,50,50,1262.20101498,run_record,cuda,single_copy,,3066,measured: run record
+lstm,AMZN,primary,1,100,50,2051.221491554,run_record,cuda,single_copy,,3116,measured: run record
+lstm,AMZN,primary,1,150,50,2539.393024879,run_record,cuda,single_copy,,3166,measured: run record
+lstm,AMZN,primary,1,200,50,2557.809416986,run_record,cuda,single_copy,,3216,measured: run record
+lstm,AMZN,primary,1,250,50,2668.9763724020004,run_record,cuda,single_copy,,3266,measured: run record
+lstm,AMZN,primary,1,300,50,2594.366911025,run_record,cuda,single_copy,,3316,measured: run record
+lstm,AMZN,primary,1,350,50,2395.1134275530003,run_record,cuda,single_copy,,3366,measured: run record
+lstm,AMZN,primary,1,400,50,3950.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+lstm,AMZN,primary,1,450,50,5816.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+lstm,AMZN,primary,1,500,50,5582.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+lstm,AMZN,primary,1,550,50,3210.704150283,run_record,cuda,single_copy,,3566,measured: run record
+lstm,AMZN,primary,1,600,50,2995.9730396740006,run_record,cuda,single_copy,,3616,measured: run record
+lstm,AMZN,primary,1,650,50,2859.974991003,run_record,cuda,single_copy,,3666,measured: run record
+lstm,AMZN,primary,1,700,50,2777.41187272,run_record,cuda,single_copy,,3716,measured: run record
+lstm,AMZN,primary,1,750,5,223.4303562760001,run_record,cuda,single_copy,,3766,measured: run record
+lstm,GOOGL,primary,1,0,50,454.296149151,run_record,cuda,single_copy,,3016,measured: run record
+lstm,GOOGL,primary,1,50,50,552.9489858050001,run_record,cuda,single_copy,,3066,measured: run record
+lstm,GOOGL,primary,1,100,50,595.3423751209998,run_record,cuda,single_copy,,3116,measured: run record
+lstm,GOOGL,primary,1,150,50,271.5280868949999,run_record,cuda,single_copy,,3166,measured: run record
+lstm,GOOGL,primary,1,200,50,272.08839357900024,run_record,cuda,single_copy,,3216,measured: run record
+lstm,GOOGL,primary,1,250,50,291.36514391699984,run_record,cuda,single_copy,,3266,measured: run record
+lstm,GOOGL,primary,1,300,50,407.8726511730001,run_record,cuda,single_copy,,3316,measured: run record
+lstm,GOOGL,primary,1,350,50,508.583876101,run_record,cuda,single_copy,,3366,measured: run record
+lstm,GOOGL,primary,1,400,50,480.3983867289999,run_record,cuda,single_copy,,3416,measured: run record
+lstm,GOOGL,primary,1,450,50,380.2670769659999,run_record,cuda,single_copy,,3466,measured: run record
+lstm,GOOGL,primary,1,500,50,403.46022242100025,run_record,cuda,single_copy,,3516,measured: run record
+lstm,GOOGL,primary,1,550,50,640.0025577209999,run_record,cuda,single_copy,,3566,measured: run record
+lstm,GOOGL,primary,1,600,50,662.224819133,run_record,cuda,single_copy,,3616,measured: run record
+lstm,GOOGL,primary,1,650,50,681.403682952,run_record,cuda,single_copy,,3666,measured: run record
+lstm,GOOGL,primary,1,700,50,658.1154393509998,run_record,cuda,single_copy,,3716,measured: run record
+lstm,GOOGL,primary,1,750,5,65.2949480870002,run_record,cuda,single_copy,,3766,measured: run record
+lstm,NVDA,primary,1,0,50,214.15586906299995,run_record,cuda,single_copy,,3016,measured: run record
+lstm,NVDA,primary,1,50,50,237.6114010289998,run_record,cuda,single_copy,,3066,measured: run record
+lstm,NVDA,primary,1,100,50,403.10264987599976,run_record,cuda,single_copy,,3116,measured: run record
+lstm,NVDA,primary,1,150,50,419.60809387100016,run_record,cuda,single_copy,,3166,measured: run record
+lstm,NVDA,primary,1,200,50,491.716709369,run_record,cuda,single_copy,,3216,measured: run record
+lstm,NVDA,primary,1,250,50,661.2860069089998,run_record,cuda,single_copy,,3266,measured: run record
+lstm,NVDA,primary,1,300,50,784.2197122259995,run_record,cuda,single_copy,,3316,measured: run record
+lstm,NVDA,primary,1,350,50,1185.7427045690006,run_record,cuda,single_copy,,3366,measured: run record
+lstm,NVDA,primary,1,400,50,1899.515785525,run_record,cuda,single_copy,,3416,measured: run record
+lstm,NVDA,primary,1,450,50,2104.130857816,run_record,cuda,single_copy,,3466,measured: run record
+lstm,NVDA,primary,1,500,50,2062.047611673,run_record,cuda,single_copy,,3516,measured: run record
+lstm,NVDA,primary,1,550,50,2098.8862231309995,run_record,cuda,single_copy,,3566,measured: run record
+lstm,NVDA,primary,1,600,50,2062.969890329,run_record,cuda,single_copy,,3616,measured: run record
+lstm,NVDA,primary,1,650,50,2087.632356602,run_record,cuda,single_copy,,3666,measured: run record
+lstm,NVDA,primary,1,700,50,2097.991610287,run_record,cuda,single_copy,,3716,measured: run record
+lstm,NVDA,primary,1,750,5,197.86597613799995,run_record,cuda,single_copy,,3766,measured: run record
+lstm,META,primary,1,0,50,764.2058243349998,run_record,cuda,single_copy,,2739,measured: run record
+lstm,META,primary,1,50,50,771.9056017030002,run_record,cuda,single_copy,,2789,measured: run record
+lstm,META,primary,1,100,50,808.1285510040002,run_record,cuda,single_copy,,2839,measured: run record
+lstm,META,primary,1,150,50,747.4227163340001,run_record,cuda,single_copy,,2889,measured: run record
+lstm,META,primary,1,200,50,742.47605002,run_record,cuda,single_copy,,2939,measured: run record
+lstm,META,primary,1,250,50,752.2301172580001,run_record,cuda,single_copy,,2989,measured: run record
+lstm,META,primary,1,300,50,747.6805626360001,run_record,cuda,single_copy,,3039,measured: run record
+lstm,META,primary,1,350,50,755.6629239409995,run_record,cuda,single_copy,,3089,measured: run record
+lstm,META,primary,1,400,50,760.0041976309994,run_record,cuda,single_copy,,3139,measured: run record
+lstm,META,primary,1,450,50,926.662584005,run_record,cuda,single_copy,,3189,measured: run record
+lstm,META,primary,1,500,50,1197.7951458539992,run_record,cuda,single_copy,,3239,measured: run record
+lstm,META,primary,1,550,50,1307.184960658,run_record,cuda,single_copy,,3289,measured: run record
+lstm,META,primary,1,600,50,1276.0348706650002,run_record,cuda,single_copy,,3339,measured: run record
+lstm,META,primary,1,650,35,939.390325964,run_record,cuda,single_copy,,3389,measured: run record
+lstm,JPM,primary,1,0,50,291.5387328310003,run_record,cuda,single_copy,,3016,measured: run record
+lstm,JPM,primary,1,50,50,378.82159893399967,run_record,cuda,single_copy,,3066,measured: run record
+lstm,JPM,primary,1,100,50,432.61403772,run_record,cuda,single_copy,,3116,measured: run record
+lstm,JPM,primary,1,150,50,513.0793646809998,run_record,cuda,single_copy,,3166,measured: run record
+lstm,JPM,primary,1,200,50,521.1390417749999,run_record,cuda,single_copy,,3216,measured: run record
+lstm,JPM,primary,1,250,50,523.1825387510003,run_record,cuda,single_copy,,3266,measured: run record
+lstm,JPM,primary,1,300,50,669.4382220980001,run_record,cuda,single_copy,,3316,measured: run record
+lstm,JPM,primary,1,350,50,523.3581436139998,run_record,cuda,single_copy,,3366,measured: run record
+lstm,JPM,primary,1,400,50,699.8046819259998,run_record,cuda,single_copy,,3416,measured: run record
+lstm,JPM,primary,1,450,50,670.384327832,run_record,cuda,single_copy,,3466,measured: run record
+lstm,JPM,primary,1,500,50,596.8122063370001,run_record,cuda,single_copy,,3516,measured: run record
+lstm,JPM,primary,1,550,50,734.897615809,run_record,cuda,single_copy,,3566,measured: run record
+lstm,JPM,primary,1,600,50,942.8028933250008,run_record,cuda,single_copy,,3616,measured: run record
+lstm,JPM,primary,1,650,50,812.6911158869989,run_record,cuda,single_copy,,3666,measured: run record
+lstm,JPM,primary,1,700,50,770.9825248500001,run_record,cuda,single_copy,,3716,measured: run record
+lstm,JPM,primary,1,750,5,70.38974041199981,run_record,cuda,single_copy,,3766,measured: run record
+lstm,XOM,primary,1,0,50,422.7963658449999,run_record,cuda,single_copy,,3016,measured: run record
+lstm,XOM,primary,1,50,50,455.144768525,run_record,cuda,single_copy,,3066,measured: run record
+lstm,XOM,primary,1,100,50,434.1666279350002,run_record,cuda,single_copy,,3116,measured: run record
+lstm,XOM,primary,1,150,50,418.044263709,run_record,cuda,single_copy,,3166,measured: run record
+lstm,XOM,primary,1,200,50,384.8032046320004,run_record,cuda,single_copy,,3216,measured: run record
+lstm,XOM,primary,1,250,50,551.9905407649999,run_record,cuda,single_copy,,3266,measured: run record
+lstm,XOM,primary,1,300,50,565.0417909489997,run_record,cuda,single_copy,,3316,measured: run record
+lstm,XOM,primary,1,350,50,671.4003940859998,run_record,cuda,single_copy,,3366,measured: run record
+lstm,XOM,primary,1,400,50,692.0077832909992,run_record,cuda,single_copy,,3416,measured: run record
+lstm,XOM,primary,1,450,50,527.9262893150008,run_record,cuda,single_copy,,3466,measured: run record
+lstm,XOM,primary,1,500,50,415.00533174299926,run_record,cuda,single_copy,,3516,measured: run record
+lstm,XOM,primary,1,550,50,477.5114409959997,run_record,cuda,single_copy,,3566,measured: run record
+lstm,XOM,primary,1,600,50,391.8955295019996,run_record,cuda,single_copy,,3616,measured: run record
+lstm,XOM,primary,1,650,50,415.176782046,run_record,cuda,single_copy,,3666,measured: run record
+lstm,XOM,primary,1,700,50,538.1541678429994,run_record,cuda,single_copy,,3716,measured: run record
+lstm,XOM,primary,1,750,5,60.06236141499994,run_record,cuda,single_copy,,3766,measured: run record
+lstm,WMT,primary,1,0,50,490.1725470190004,run_record,cuda,single_copy,,3016,measured: run record
+lstm,WMT,primary,1,50,50,455.1828424119999,run_record,cuda,single_copy,,3066,measured: run record
+lstm,WMT,primary,1,100,50,466.0132759439998,run_record,cuda,single_copy,,3116,measured: run record
+lstm,WMT,primary,1,150,50,425.343593398,run_record,cuda,single_copy,,3166,measured: run record
+lstm,WMT,primary,1,200,50,467.0000364749994,run_record,cuda,single_copy,,3216,measured: run record
+lstm,WMT,primary,1,250,50,529.4661824730001,run_record,cuda,single_copy,,3266,measured: run record
+lstm,WMT,primary,1,300,50,501.3820694310002,run_record,cuda,single_copy,,3316,measured: run record
+lstm,WMT,primary,1,350,50,486.7282078849999,run_record,cuda,single_copy,,3366,measured: run record
+lstm,WMT,primary,1,400,50,610.5380567540005,run_record,cuda,single_copy,,3416,measured: run record
+lstm,WMT,primary,1,450,50,585.9036990410004,run_record,cuda,single_copy,,3466,measured: run record
+lstm,WMT,primary,1,500,50,569.4038070679999,run_record,cuda,single_copy,,3516,measured: run record
+lstm,WMT,primary,1,550,50,608.6250598069998,run_record,cuda,yes,,3566,measured: run record
+lstm,WMT,primary,1,600,50,603.252037747,run_record,cuda,yes,,3616,measured: run record
+lstm,WMT,primary,1,650,50,587.02451697,run_record,cuda,yes,,3666,measured: run record
+lstm,WMT,primary,1,700,50,1402.1588792780012,run_record,cuda,single_copy,,3716,measured: run record
+lstm,WMT,primary,1,750,5,102.21765998599948,run_record,cuda,single_copy,,3766,measured: run record
+lstm,KO,primary,1,0,50,2434.796248260999,run_record,cuda,yes,,3016,measured: run record
+lstm,KO,primary,1,50,50,2417.25663817,run_record,cuda,yes,,3066,measured: run record
+lstm,KO,primary,1,100,50,2575.607803041001,run_record,cuda,yes,,3116,measured: run record
+lstm,KO,primary,1,150,50,2891.4053516390013,run_record,cuda,yes,,3166,measured: run record
+lstm,KO,primary,1,200,50,2412.657818902,run_record,cuda,yes,,3216,measured: run record
+lstm,KO,primary,1,250,50,2558.229929732999,run_record,cuda,yes,,3266,measured: run record
+lstm,KO,primary,1,300,50,2995.070239034001,run_record,cuda,yes,2 copies,3316,measured: run record
+lstm,KO,primary,1,350,50,3038.0714501079965,run_record,cuda,yes,2 copies,3366,measured: run record
+lstm,KO,primary,1,400,50,2768.8959843509983,run_record,cuda,yes,2 copies,3416,measured: run record
+lstm,KO,primary,1,450,50,3162.382592058999,run_record,cuda,yes,2 copies,3466,measured: run record
+lstm,KO,primary,1,500,50,3432.788808577001,run_record,cuda,yes,2 copies,3516,measured: run record
+lstm,KO,primary,1,550,50,3317.9922241629997,run_record,cuda,yes,2 copies,3566,measured: run record
+lstm,KO,primary,1,600,50,3509.330355643,run_record,cuda,yes,,3616,measured: run record
+lstm,KO,primary,1,650,50,3529.7206759220003,run_record,cuda,yes,,3666,measured: run record
+lstm,KO,primary,1,700,50,3646.360936962,run_record,cuda,yes,,3716,measured: run record
+lstm,KO,primary,1,750,5,571.4028812820006,run_record,cuda,single_copy,,3766,measured: run record
+lstm,AAPL,primary,5,0,50,813.148722453,run_record,cuda,yes,,3016,measured: run record
+lstm,AAPL,primary,5,50,50,706.869967924,run_record,cuda,yes,,3066,measured: run record
+lstm,AAPL,primary,5,100,50,559.0571693830002,run_record,cuda,yes,,3116,measured: run record
+lstm,AAPL,primary,5,150,50,384.3454218989996,run_record,cuda,yes,,3166,measured: run record
+lstm,AAPL,primary,5,200,50,297.7588073090001,run_record,cuda,yes,,3216,measured: run record
+lstm,AAPL,primary,5,250,50,193.42822382399984,run_record,cuda,yes,,3266,measured: run record
+lstm,AAPL,primary,5,300,50,230.15674018000027,run_record,cuda,yes,,3316,measured: run record
+lstm,AAPL,primary,5,350,50,188.97548808200008,run_record,cuda,yes,,3366,measured: run record
+lstm,AAPL,primary,5,400,50,261.59655250000014,run_record,cuda,yes,,3416,measured: run record
+lstm,AAPL,primary,5,450,50,264.346889859,run_record,cuda,yes,,3466,measured: run record
+lstm,AAPL,primary,5,500,50,475.6690116249997,run_record,cuda,yes,,3516,measured: run record
+lstm,AAPL,primary,5,550,50,690.0784801520003,run_record,cuda,yes,,3566,measured: run record
+lstm,AAPL,primary,5,600,50,632.1620349550003,run_record,cuda,yes,,3616,measured: run record
+lstm,AAPL,primary,5,650,50,751.1761891370006,run_record,cuda,yes,,3666,measured: run record
+lstm,AAPL,primary,5,700,50,576.6076555930003,run_record,cuda,yes,,3716,measured: run record
+lstm,AAPL,primary,5,750,1,9.822513828999943,run_record,cuda,yes,,3766,measured: run record
+lstm,MSFT,primary,5,0,50,300.404129838,run_record,cuda,yes,,3016,measured: run record
+lstm,MSFT,primary,5,50,50,296.63385664899994,run_record,cuda,yes,,3066,measured: run record
+lstm,MSFT,primary,5,100,50,233.04353144100003,run_record,cuda,yes,,3116,measured: run record
+lstm,MSFT,primary,5,150,50,253.94973105400004,run_record,cuda,yes,,3166,measured: run record
+lstm,MSFT,primary,5,200,50,282.9672225479999,run_record,cuda,yes,,3216,measured: run record
+lstm,MSFT,primary,5,250,50,224.402969839,run_record,cuda,yes,,3266,measured: run record
+lstm,MSFT,primary,5,300,50,208.930586339,run_record,cuda,yes,,3316,measured: run record
+lstm,MSFT,primary,5,350,50,206.90359286099988,run_record,cuda,yes,,3366,measured: run record
+lstm,MSFT,primary,5,400,50,209.95882505400004,run_record,cuda,yes,,3416,measured: run record
+lstm,MSFT,primary,5,450,50,230.8311209630001,run_record,cuda,yes,,3466,measured: run record
+lstm,MSFT,primary,5,500,50,229.98953792700013,run_record,cuda,yes,,3516,measured: run record
+lstm,MSFT,primary,5,550,50,277.96168814700013,run_record,cuda,yes,,3566,measured: run record
+lstm,MSFT,primary,5,600,50,295.3066068320004,run_record,cuda,yes,,3616,measured: run record
+lstm,MSFT,primary,5,650,50,285.9570888530002,run_record,cuda,yes,,3666,measured: run record
+lstm,MSFT,primary,5,700,50,341.1573887300001,run_record,cuda,yes,,3716,measured: run record
+lstm,MSFT,primary,5,750,1,5.443840061999708,run_record,cuda,yes,,3766,measured: run record
+lstm,AMZN,primary,5,0,50,1556.436754034,run_record,cuda,yes,,3016,measured: run record
+lstm,AMZN,primary,5,50,50,1513.197754549,run_record,cuda,yes,,3066,measured: run record
+lstm,AMZN,primary,5,100,50,2011.72979016,run_record,cuda,yes,,3116,measured: run record
+lstm,AMZN,primary,5,150,50,2377.7960689950005,run_record,cuda,yes,,3166,measured: run record
+lstm,AMZN,primary,5,200,50,2419.183277167,run_record,cuda,yes,,3216,measured: run record
+lstm,AMZN,primary,5,250,50,2151.838561417,run_record,cuda,yes,,3266,measured: run record
+lstm,AMZN,primary,5,300,50,2351.9019162859986,run_record,cuda,yes,,3316,measured: run record
+lstm,AMZN,primary,5,350,50,1429.9527225769998,run_record,cuda,yes,,3366,measured: run record
+lstm,AMZN,primary,5,400,50,1204.8446695049988,run_record,cuda,yes,,3416,measured: run record
+lstm,AMZN,primary,5,450,50,1270.091742712997,run_record,cuda,yes,,3466,measured: run record
+lstm,AMZN,primary,5,500,50,1395.7599210320004,run_record,cuda,yes,,3516,measured: run record
+lstm,AMZN,primary,5,550,50,1558.533325250999,run_record,cuda,yes,,3566,measured: run record
+lstm,AMZN,primary,5,600,50,1564.416158668002,run_record,cuda,yes,,3616,measured: run record
+lstm,AMZN,primary,5,650,50,1384.9473926089995,run_record,cuda,yes,,3666,measured: run record
+lstm,AMZN,primary,5,700,50,1601.0622576860003,run_record,cuda,yes,,3716,measured: run record
+lstm,AMZN,primary,5,750,1,27.22936608600139,run_record,cuda,yes,,3766,measured: run record
+lstm,GOOGL,primary,5,0,50,197.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+lstm,GOOGL,primary,5,50,50,198.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+lstm,GOOGL,primary,5,100,50,247.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+lstm,GOOGL,primary,5,150,50,266.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+lstm,GOOGL,primary,5,200,50,753.0,worker_log,cuda,single_copy,,3216,measured: worker log summary line
+lstm,GOOGL,primary,5,250,50,711.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+lstm,GOOGL,primary,5,300,50,746.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+lstm,GOOGL,primary,5,350,50,597.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+lstm,GOOGL,primary,5,400,50,703.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+lstm,GOOGL,primary,5,450,50,715.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+lstm,GOOGL,primary,5,500,50,545.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+lstm,GOOGL,primary,5,550,50,609.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+lstm,GOOGL,primary,5,600,50,604.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+lstm,GOOGL,primary,5,650,50,495.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+lstm,GOOGL,primary,5,700,50,502.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+lstm,GOOGL,primary,5,750,1,14.0,worker_log,cuda,single_copy,,3766,measured: worker log summary line
+lstm,NVDA,primary,5,0,50,,missing,,,,3016,not recovered
+lstm,NVDA,primary,5,50,50,,missing,,,,3066,not recovered
+lstm,NVDA,primary,5,100,50,,missing,,,,3116,not recovered
+lstm,NVDA,primary,5,150,50,,missing,,,,3166,not recovered
+lstm,NVDA,primary,5,200,50,,missing,,,,3216,not recovered
+lstm,NVDA,primary,5,250,50,,missing,,,,3266,not recovered
+lstm,NVDA,primary,5,300,50,,missing,,,,3316,not recovered
+lstm,NVDA,primary,5,350,50,,missing,,,,3366,not recovered
+lstm,NVDA,primary,5,400,50,1432.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+lstm,NVDA,primary,5,450,50,714.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+lstm,NVDA,primary,5,500,50,550.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+lstm,NVDA,primary,5,550,50,675.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+lstm,NVDA,primary,5,600,50,562.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+lstm,NVDA,primary,5,650,50,469.090637369,run_record,cuda,yes,,3666,measured: run record
+lstm,NVDA,primary,5,700,50,257.277563063,run_record,cuda,yes,,3716,measured: run record
+lstm,NVDA,primary,5,750,1,14.200718827000005,run_record,cuda,yes,2 copies,3766,measured: run record
+lstm,META,primary,5,0,50,,missing,,,,2739,not recovered
+lstm,META,primary,5,50,50,,missing,,,,2789,not recovered
+lstm,META,primary,5,100,50,,missing,,,,2839,not recovered
+lstm,META,primary,5,150,50,,missing,,,,2889,not recovered
+lstm,META,primary,5,200,50,,missing,,,,2939,not recovered
+lstm,META,primary,5,250,50,,missing,,,,2989,not recovered
+lstm,META,primary,5,300,50,,missing,,,,3039,not recovered
+lstm,META,primary,5,350,50,,missing,,,,3089,not recovered
+lstm,META,primary,5,400,50,,missing,,,,3139,not recovered
+lstm,META,primary,5,450,50,,missing,,,,3189,not recovered
+lstm,META,primary,5,500,50,,missing,,,,3239,not recovered
+lstm,META,primary,5,550,50,,missing,,,,3289,not recovered
+lstm,META,primary,5,600,50,989.0,worker_log,cuda,single_copy,,3339,measured: worker log summary line
+lstm,META,primary,5,650,31,424.0,worker_log,cuda,single_copy,,3389,measured: worker log summary line
+lstm,JPM,primary,5,0,50,199.399366707,run_record,cuda,single_copy,,3016,measured: run record
+lstm,JPM,primary,5,50,50,232.33843774699997,run_record,cuda,single_copy,,3066,measured: run record
+lstm,JPM,primary,5,100,50,249.90583245000005,run_record,cuda,single_copy,,3116,measured: run record
+lstm,JPM,primary,5,150,50,266.91399467199994,run_record,cuda,single_copy,,3166,measured: run record
+lstm,JPM,primary,5,200,50,262.76086969000016,run_record,cuda,single_copy,,3216,measured: run record
+lstm,JPM,primary,5,250,50,259.7390565559999,run_record,cuda,single_copy,,3266,measured: run record
+lstm,JPM,primary,5,300,50,295.0230796389999,run_record,cuda,single_copy,,3316,measured: run record
+lstm,JPM,primary,5,350,50,304.82737642300003,run_record,cuda,single_copy,,3366,measured: run record
+lstm,JPM,primary,5,400,50,273.99802065899985,run_record,cuda,single_copy,,3416,measured: run record
+lstm,JPM,primary,5,450,50,317.4661858059999,run_record,cuda,single_copy,,3466,measured: run record
+lstm,JPM,primary,5,500,50,316.2334942790003,run_record,cuda,single_copy,,3516,measured: run record
+lstm,JPM,primary,5,550,50,1923.9018133929997,run_record_ambiguous,cpu/cuda,no,"2 copies, 272-3576 s",3566,"measured: duplicate-run record, kept copy not identified (median)"
+lstm,JPM,primary,5,600,50,1814.3002412165008,run_record_ambiguous,cpu/cuda,no,"2 copies, 278-3350 s",3616,"measured: duplicate-run record, kept copy not identified (median)"
+lstm,JPM,primary,5,650,50,1876.668277366,run_record_ambiguous,cpu/cuda,no,"2 copies, 272-3481 s",3666,"measured: duplicate-run record, kept copy not identified (median)"
+lstm,JPM,primary,5,700,50,1923.021672896,run_record_ambiguous,cpu/cuda,no,"2 copies, 289-3557 s",3716,"measured: duplicate-run record, kept copy not identified (median)"
+lstm,JPM,primary,5,750,1,6.440369091999855,run_record,cuda,yes,2 copies,3766,measured: run record
+lstm,XOM,primary,5,0,50,196.2340444429992,run_record,cuda,single_copy,,3016,measured: run record
+lstm,XOM,primary,5,50,50,139.0429651180002,run_record,cuda,single_copy,,3066,measured: run record
+lstm,XOM,primary,5,100,50,154.73634781200053,run_record,cuda,single_copy,,3116,measured: run record
+lstm,XOM,primary,5,150,50,159.16205654200076,run_record,cuda,single_copy,,3166,measured: run record
+lstm,XOM,primary,5,200,50,201.80515855500016,run_record,cuda,single_copy,,3216,measured: run record
+lstm,XOM,primary,5,250,50,207.24864502400035,run_record,cuda,single_copy,,3266,measured: run record
+lstm,XOM,primary,5,300,50,180.99557913099943,run_record,cuda,single_copy,,3316,measured: run record
+lstm,XOM,primary,5,350,50,179.06546326199987,run_record,cuda,single_copy,,3366,measured: run record
+lstm,XOM,primary,5,400,50,178.70974775099967,run_record,cuda,single_copy,,3416,measured: run record
+lstm,XOM,primary,5,450,50,181.48601807000068,run_record,cuda,single_copy,,3466,measured: run record
+lstm,XOM,primary,5,500,50,183.0138768960005,run_record,cuda,single_copy,,3516,measured: run record
+lstm,XOM,primary,5,550,50,177.96483020599953,run_record,cuda,single_copy,,3566,measured: run record
+lstm,XOM,primary,5,600,50,159.25225968500035,run_record,cuda,single_copy,,3616,measured: run record
+lstm,XOM,primary,5,650,50,247.28733618299972,run_record,cuda,single_copy,,3666,measured: run record
+lstm,XOM,primary,5,700,50,216.14293548399928,run_record,cuda,single_copy,,3716,measured: run record
+lstm,XOM,primary,5,750,1,3.469393176000267,run_record,cuda,yes,,3766,measured: run record
+lstm,WMT,primary,5,0,50,544.433650236,run_record,cuda,single_copy,,3016,measured: run record
+lstm,WMT,primary,5,50,50,518.102942148,run_record,cuda,single_copy,,3066,measured: run record
+lstm,WMT,primary,5,100,50,457.3366968739999,run_record,cuda,single_copy,,3116,measured: run record
+lstm,WMT,primary,5,150,50,479.86120313100014,run_record,cuda,single_copy,,3166,measured: run record
+lstm,WMT,primary,5,200,50,479.8678534989999,run_record,cuda,single_copy,,3216,measured: run record
+lstm,WMT,primary,5,250,50,557.7736370160001,run_record,cuda,single_copy,,3266,measured: run record
+lstm,WMT,primary,5,300,50,525.454163465,run_record,cuda,single_copy,,3316,measured: run record
+lstm,WMT,primary,5,350,50,494.1620765870002,run_record,cuda,single_copy,,3366,measured: run record
+lstm,WMT,primary,5,400,50,461.8193181269999,run_record,cuda,single_copy,,3416,measured: run record
+lstm,WMT,primary,5,450,50,490.50470049900014,run_record,cuda,single_copy,,3466,measured: run record
+lstm,WMT,primary,5,500,50,519.1044194609995,run_record,cuda,single_copy,,3516,measured: run record
+lstm,WMT,primary,5,550,50,584.5111232340005,run_record,cuda,single_copy,,3566,measured: run record
+lstm,WMT,primary,5,600,50,572.714985265,run_record,cuda,single_copy,,3616,measured: run record
+lstm,WMT,primary,5,650,50,481.1936854249998,run_record,cuda,single_copy,,3666,measured: run record
+lstm,WMT,primary,5,700,50,678.5130018569998,run_record,cuda,single_copy,,3716,measured: run record
+lstm,WMT,primary,5,750,1,13.45475618599994,run_record,cuda,yes,,3766,measured: run record
+lstm,KO,primary,5,0,50,2552.773002422,run_record,cuda,single_copy,,3016,measured: run record
+lstm,KO,primary,5,50,50,2305.746045279,run_record,cuda,single_copy,,3066,measured: run record
+lstm,KO,primary,5,100,50,2692.0925975200007,run_record,cuda,single_copy,,3116,measured: run record
+lstm,KO,primary,5,150,50,2640.724269019,run_record,cuda,single_copy,,3166,measured: run record
+lstm,KO,primary,5,200,50,2825.554080034999,run_record,cuda,single_copy,,3216,measured: run record
+lstm,KO,primary,5,250,50,3263.253285922001,run_record,cuda,single_copy,,3266,measured: run record
+lstm,KO,primary,5,300,50,2578.1078417034987,run_record_ambiguous,cuda,no,"2 copies, 2575-2581 s",3316,"measured: duplicate-run record, kept copy not identified (median)"
+lstm,KO,primary,5,350,50,3386.395995277002,run_record,cuda,single_copy,,3366,measured: run record
+lstm,KO,primary,5,400,50,2941.1927148549985,run_record,cuda,single_copy,,3416,measured: run record
+lstm,KO,primary,5,450,50,3025.151006674001,run_record,cuda,single_copy,,3466,measured: run record
+lstm,KO,primary,5,500,50,3292.116118879001,run_record,cuda,single_copy,,3516,measured: run record
+lstm,KO,primary,5,550,50,3428.1098422039995,run_record,cuda,single_copy,,3566,measured: run record
+lstm,KO,primary,5,600,50,3556.7089656610005,run_record,cuda,single_copy,,3616,measured: run record
+lstm,KO,primary,5,650,50,3523.127436689,run_record,cuda,single_copy,,3666,measured: run record
+lstm,KO,primary,5,700,50,3704.918520575,run_record,cuda,single_copy,,3716,measured: run record
+lstm,KO,primary,5,750,1,94.247990746,run_record,cuda,yes,,3766,measured: run record
+lstm,AAPL,primary,21,0,50,287.414759903,run_record,cuda,single_copy,,3016,measured: run record
+lstm,AAPL,primary,21,50,50,294.418773366,run_record,cuda,single_copy,,3066,measured: run record
+lstm,AAPL,primary,21,100,50,483.0169756690001,run_record,cuda,single_copy,,3116,measured: run record
+lstm,AAPL,primary,21,150,50,512.6999427580001,run_record,cuda,single_copy,,3166,measured: run record
+lstm,AAPL,primary,21,200,50,323.4325723049999,run_record,cuda,single_copy,,3216,measured: run record
+lstm,AAPL,primary,21,250,50,160.28895547899992,run_record,cuda,single_copy,,3266,measured: run record
+lstm,AAPL,primary,21,300,50,157.4223764369999,run_record,cuda,single_copy,,3316,measured: run record
+lstm,AAPL,primary,21,350,50,211.433733803,run_record,cuda,single_copy,,3366,measured: run record
+lstm,AAPL,primary,21,400,50,215.377406134,run_record,cuda,single_copy,,3416,measured: run record
+lstm,AAPL,primary,21,450,50,171.79679732199975,run_record,cuda,single_copy,,3466,measured: run record
+lstm,AAPL,primary,21,500,50,167.79001979899977,run_record,cuda,single_copy,,3516,measured: run record
+lstm,AAPL,primary,21,550,50,185.893179229,run_record,cuda,single_copy,,3566,measured: run record
+lstm,AAPL,primary,21,600,50,202.8040327079998,run_record,cuda,single_copy,,3616,measured: run record
+lstm,AAPL,primary,21,650,50,178.44640387100026,run_record,cuda,single_copy,,3666,measured: run record
+lstm,AAPL,primary,21,700,35,128.68718712500004,run_record,cuda,single_copy,,3716,measured: run record
+lstm,MSFT,primary,21,0,50,349.8233303320003,run_record,cuda,single_copy,,3016,measured: run record
+lstm,MSFT,primary,21,50,50,332.8337768430001,run_record,cuda,single_copy,,3066,measured: run record
+lstm,MSFT,primary,21,100,50,292.7866811059994,run_record,cuda,single_copy,,3116,measured: run record
+lstm,MSFT,primary,21,150,50,318.5176677640002,run_record,cuda,single_copy,,3166,measured: run record
+lstm,MSFT,primary,21,200,50,310.3696074360005,run_record,cuda,single_copy,,3216,measured: run record
+lstm,MSFT,primary,21,250,50,266.7091825359994,run_record,cuda,single_copy,,3266,measured: run record
+lstm,MSFT,primary,21,300,50,290.4096490310003,run_record,cuda,single_copy,,3316,measured: run record
+lstm,MSFT,primary,21,350,50,276.6163243199999,run_record,cuda,single_copy,,3366,measured: run record
+lstm,MSFT,primary,21,400,50,346.124315045,run_record,cuda,single_copy,,3416,measured: run record
+lstm,MSFT,primary,21,450,50,392.6618431960005,run_record,cuda,single_copy,,3466,measured: run record
+lstm,MSFT,primary,21,500,50,361.9088332219999,run_record,cuda,single_copy,,3516,measured: run record
+lstm,MSFT,primary,21,550,50,325.5818763520001,run_record,cuda,single_copy,,3566,measured: run record
+lstm,MSFT,primary,21,600,50,329.9393113410006,run_record,cuda,single_copy,,3616,measured: run record
+lstm,MSFT,primary,21,650,50,295.1559056160004,run_record,cuda,single_copy,,3666,measured: run record
+lstm,MSFT,primary,21,700,35,217.4933429499997,run_record,cuda,single_copy,,3716,measured: run record
+lstm,AMZN,primary,21,0,50,1106.2452489330003,run_record,cuda,single_copy,,3016,measured: run record
+lstm,AMZN,primary,21,50,50,1147.691310319,run_record,cuda,single_copy,,3066,measured: run record
+lstm,AMZN,primary,21,100,50,1172.302185425,run_record,cuda,single_copy,,3116,measured: run record
+lstm,AMZN,primary,21,150,50,1290.0241217959992,run_record,cuda,single_copy,,3166,measured: run record
+lstm,AMZN,primary,21,200,50,1199.8820391299996,run_record,cuda,single_copy,,3216,measured: run record
+lstm,AMZN,primary,21,250,50,1266.5935565960008,run_record,cuda,single_copy,,3266,measured: run record
+lstm,AMZN,primary,21,300,50,1297.2489439620003,run_record,cuda,single_copy,,3316,measured: run record
+lstm,AMZN,primary,21,350,50,1326.7833772129998,run_record,cuda,single_copy,,3366,measured: run record
+lstm,AMZN,primary,21,400,50,1213.9897231180005,run_record,cuda,single_copy,,3416,measured: run record
+lstm,AMZN,primary,21,450,50,1337.2359096309992,run_record,cuda,single_copy,,3466,measured: run record
+lstm,AMZN,primary,21,500,50,1288.7391026090008,run_record,cuda,single_copy,,3516,measured: run record
+lstm,AMZN,primary,21,550,50,1492.9243593630017,run_record,cuda,single_copy,,3566,measured: run record
+lstm,AMZN,primary,21,600,50,1654.1972899430002,run_record,cuda,single_copy,,3616,measured: run record
+lstm,AMZN,primary,21,650,50,1541.1560044639991,run_record,cuda,single_copy,,3666,measured: run record
+lstm,AMZN,primary,21,700,35,1027.2957886830009,run_record,cuda,single_copy,,3716,measured: run record
+lstm,GOOGL,primary,21,0,50,198.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+lstm,GOOGL,primary,21,50,50,192.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+lstm,GOOGL,primary,21,100,50,215.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+lstm,GOOGL,primary,21,150,50,231.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+lstm,GOOGL,primary,21,200,50,508.0,worker_log,cuda,single_copy,,3216,measured: worker log summary line
+lstm,GOOGL,primary,21,250,50,606.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+lstm,GOOGL,primary,21,300,50,574.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+lstm,GOOGL,primary,21,350,50,505.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+lstm,GOOGL,primary,21,400,50,503.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+lstm,GOOGL,primary,21,450,50,442.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+lstm,GOOGL,primary,21,500,50,436.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+lstm,GOOGL,primary,21,550,50,400.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+lstm,GOOGL,primary,21,600,50,403.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+lstm,GOOGL,primary,21,650,50,431.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+lstm,GOOGL,primary,21,700,35,301.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+lstm,NVDA,primary,21,0,50,,missing,,,,3016,not recovered
+lstm,NVDA,primary,21,50,50,,missing,,,,3066,not recovered
+lstm,NVDA,primary,21,100,50,,missing,,,,3116,not recovered
+lstm,NVDA,primary,21,150,50,,missing,,,,3166,not recovered
+lstm,NVDA,primary,21,200,50,,missing,,,,3216,not recovered
+lstm,NVDA,primary,21,250,50,686.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+lstm,NVDA,primary,21,300,50,612.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+lstm,NVDA,primary,21,350,50,396.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+lstm,NVDA,primary,21,400,50,339.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+lstm,NVDA,primary,21,450,50,297.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+lstm,NVDA,primary,21,500,50,282.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+lstm,NVDA,primary,21,550,50,284.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+lstm,NVDA,primary,21,600,50,273.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+lstm,NVDA,primary,21,650,50,261.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+lstm,NVDA,primary,21,700,35,172.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+lstm,META,primary,21,0,50,,missing,,,,2739,not recovered
+lstm,META,primary,21,50,50,,missing,,,,2789,not recovered
+lstm,META,primary,21,100,50,,missing,,,,2839,not recovered
+lstm,META,primary,21,150,50,,missing,,,,2889,not recovered
+lstm,META,primary,21,200,50,,missing,,,,2939,not recovered
+lstm,META,primary,21,250,50,,missing,,,,2989,not recovered
+lstm,META,primary,21,300,50,,missing,,,,3039,not recovered
+lstm,META,primary,21,350,50,,missing,,,,3089,not recovered
+lstm,META,primary,21,400,50,,missing,,,,3139,not recovered
+lstm,META,primary,21,450,50,,missing,,,,3189,not recovered
+lstm,META,primary,21,500,50,,missing,,,,3239,not recovered
+lstm,META,primary,21,550,50,,missing,,,,3289,not recovered
+lstm,META,primary,21,600,50,852.0,worker_log,cuda,single_copy,,3339,measured: worker log summary line
+lstm,META,primary,21,650,15,276.0,worker_log,cuda,single_copy,,3389,measured: worker log summary line
+lstm,JPM,primary,21,0,50,195.423247911,run_record,cuda,yes,,3016,measured: run record
+lstm,JPM,primary,21,50,50,237.94523035299997,run_record,cuda,yes,,3066,measured: run record
+lstm,JPM,primary,21,100,50,334.6635701779999,run_record,cuda,yes,,3116,measured: run record
+lstm,JPM,primary,21,150,50,316.1140143749999,run_record,cuda,yes,,3166,measured: run record
+lstm,JPM,primary,21,200,50,324.62381908600014,run_record,cuda,yes,,3216,measured: run record
+lstm,JPM,primary,21,250,50,253.389971542,run_record,cuda,yes,,3266,measured: run record
+lstm,JPM,primary,21,300,50,254.84364049400028,run_record,cuda,yes,,3316,measured: run record
+lstm,JPM,primary,21,350,50,246.61503702799973,run_record,cuda,yes,,3366,measured: run record
+lstm,JPM,primary,21,400,50,247.4462718220002,run_record,cuda,yes,,3416,measured: run record
+lstm,JPM,primary,21,450,50,271.70659110700035,run_record,cuda,yes,,3466,measured: run record
+lstm,JPM,primary,21,500,50,277.21665591300007,run_record,cuda,yes,,3516,measured: run record
+lstm,JPM,primary,21,550,50,294.4584440240001,run_record,cuda,yes,2 copies,3566,measured: run record
+lstm,JPM,primary,21,600,50,290.74624539800016,run_record,cuda,yes,2 copies,3616,measured: run record
+lstm,JPM,primary,21,650,50,306.602877797,run_record,cuda,yes,2 copies,3666,measured: run record
+lstm,JPM,primary,21,700,35,183.49572139300017,run_record,cuda,yes,2 copies,3716,measured: run record
+lstm,XOM,primary,21,0,50,163.81307210900013,run_record,cuda,yes,,3016,measured: run record
+lstm,XOM,primary,21,50,50,167.77502620399991,run_record,cuda,yes,,3066,measured: run record
+lstm,XOM,primary,21,100,50,135.858175931,run_record,cuda,yes,,3116,measured: run record
+lstm,XOM,primary,21,150,50,134.21618046000003,run_record,cuda,yes,,3166,measured: run record
+lstm,XOM,primary,21,200,50,177.45930280200082,run_record,cuda,yes,,3216,measured: run record
+lstm,XOM,primary,21,250,50,152.22691680200023,run_record,cuda,yes,,3266,measured: run record
+lstm,XOM,primary,21,300,50,122.23261775900028,run_record,cuda,yes,,3316,measured: run record
+lstm,XOM,primary,21,350,50,116.27982687199984,run_record,cuda,yes,,3366,measured: run record
+lstm,XOM,primary,21,400,50,119.4626770270006,run_record,cuda,yes,,3416,measured: run record
+lstm,XOM,primary,21,450,50,120.2862772440003,run_record,cuda,yes,,3466,measured: run record
+lstm,XOM,primary,21,500,50,141.23346819000017,run_record,cuda,yes,,3516,measured: run record
+lstm,XOM,primary,21,550,50,136.38861122900016,run_record,cuda,yes,,3566,measured: run record
+lstm,XOM,primary,21,600,50,142.24046396799986,run_record,cuda,yes,,3616,measured: run record
+lstm,XOM,primary,21,650,50,169.28211741999985,run_record,cuda,yes,,3666,measured: run record
+lstm,XOM,primary,21,700,35,123.4892423250003,run_record,cuda,yes,,3716,measured: run record
+lstm,WMT,primary,21,0,50,410.335711274,run_record,cuda,yes,,3016,measured: run record
+lstm,WMT,primary,21,50,50,379.8885038460001,run_record,cuda,yes,,3066,measured: run record
+lstm,WMT,primary,21,100,50,401.239193269,run_record,cuda,yes,,3116,measured: run record
+lstm,WMT,primary,21,150,50,440.341569688,run_record,cuda,yes,,3166,measured: run record
+lstm,WMT,primary,21,200,50,621.8817886930001,run_record,cuda,yes,,3216,measured: run record
+lstm,WMT,primary,21,250,50,503.0646183969998,run_record,cuda,yes,,3266,measured: run record
+lstm,WMT,primary,21,300,50,533.1450038749999,run_record,cuda,yes,,3316,measured: run record
+lstm,WMT,primary,21,350,50,480.8097320509996,run_record,cuda,yes,,3366,measured: run record
+lstm,WMT,primary,21,400,50,580.7114423609996,run_record,cuda,yes,,3416,measured: run record
+lstm,WMT,primary,21,450,50,530.2660603509994,run_record,cuda,yes,,3466,measured: run record
+lstm,WMT,primary,21,500,50,469.32689685199966,run_record,cuda,yes,,3516,measured: run record
+lstm,WMT,primary,21,550,50,557.340717129,run_record,cuda,yes,,3566,measured: run record
+lstm,WMT,primary,21,600,50,598.6796334180008,run_record,cuda,yes,,3616,measured: run record
+lstm,WMT,primary,21,650,50,565.1500089129995,run_record,cuda,yes,,3666,measured: run record
+lstm,WMT,primary,21,700,35,406.81798314700063,run_record,cuda,yes,,3716,measured: run record
+lstm,KO,primary,21,0,50,2753.9896652200005,run_record,cuda,yes,,3016,measured: run record
+lstm,KO,primary,21,50,50,2950.702226276,run_record,cuda,yes,,3066,measured: run record
+lstm,KO,primary,21,100,50,1302.2394939119986,run_record,cuda,yes,,3116,measured: run record
+lstm,KO,primary,21,150,50,1501.1672552910022,run_record,cuda,yes,,3166,measured: run record
+lstm,KO,primary,21,200,50,1329.459789433,run_record,cuda,yes,,3216,measured: run record
+lstm,KO,primary,21,250,50,1555.7022744210008,run_record,cuda,yes,,3266,measured: run record
+lstm,KO,primary,21,300,50,1679.054347041998,run_record,cuda,yes,,3316,measured: run record
+lstm,KO,primary,21,350,50,1820.7582533879977,run_record,cuda,yes,,3366,measured: run record
+lstm,KO,primary,21,400,50,1584.4812194570004,run_record,cuda,yes,,3416,measured: run record
+lstm,KO,primary,21,450,50,1681.8827485180009,run_record,cuda,yes,,3466,measured: run record
+lstm,KO,primary,21,500,50,1828.2903017129995,run_record,cuda,yes,,3516,measured: run record
+lstm,KO,primary,21,550,50,3660.577692612,run_record,cuda,yes,,3566,measured: run record
+lstm,KO,primary,21,600,50,4019.893287271,run_record,cuda,yes,,3616,measured: run record
+lstm,KO,primary,21,650,50,3888.349527714,run_record,cuda,yes,,3666,measured: run record
+lstm,KO,primary,21,700,35,2858.75481053,run_record,cuda,yes,,3716,measured: run record
+lstm,AAPL,secondary,1,0,50,748.7690860260004,run_record,cuda,yes,,1760,measured: run record
+lstm,AAPL,secondary,1,50,50,1147.0314736270002,run_record,cuda,yes,,1810,measured: run record
+lstm,AAPL,secondary,1,100,50,1061.5798936379997,run_record,cuda,yes,,1860,measured: run record
+lstm,AAPL,secondary,1,150,50,1223.6112616469995,run_record,cuda,yes,,1910,measured: run record
+lstm,AAPL,secondary,1,200,50,958.852017004,run_record,cuda,yes,,1960,measured: run record
+lstm,AAPL,secondary,1,250,50,549.6230553710002,run_record,cuda,yes,,2010,measured: run record
+lstm,AAPL,secondary,1,300,50,508.288721373,run_record,cuda,yes,,2060,measured: run record
+lstm,AAPL,secondary,1,350,50,486.2368366999999,run_record,cuda,yes,,2110,measured: run record
+lstm,AAPL,secondary,1,400,50,353.0148659050001,run_record,cuda,yes,,2160,measured: run record
+lstm,AAPL,secondary,1,450,50,629.6038604579999,run_record,cuda,yes,,2210,measured: run record
+lstm,AAPL,secondary,1,500,50,543.6515609409998,run_record,cuda,yes,,2260,measured: run record
+lstm,AAPL,secondary,1,550,50,1250.650128584,run_record,cuda,yes,,2310,measured: run record
+lstm,AAPL,secondary,1,600,50,1071.1576730590004,run_record,cuda,yes,,2360,measured: run record
+lstm,AAPL,secondary,1,650,50,1282.1561439319998,run_record,cuda,yes,,2410,measured: run record
+lstm,AAPL,secondary,1,700,50,1110.40094771,run_record,cuda,yes,,2460,measured: run record
+lstm,AAPL,secondary,1,750,6,136.46881947600014,run_record,cuda,yes,,2510,measured: run record
+lstm,MSFT,secondary,1,0,50,4404.85025168,run_record,cpu,single_copy,,1760,measured: run record
+lstm,MSFT,secondary,1,50,50,145.53130415699997,run_record,cuda,yes,,1810,measured: run record
+lstm,MSFT,secondary,1,100,50,139.85366387399995,run_record,cuda,yes,,1860,measured: run record
+lstm,MSFT,secondary,1,150,50,150.80175644199994,run_record,cuda,yes,,1910,measured: run record
+lstm,MSFT,secondary,1,200,50,155.8585264279999,run_record,cuda,yes,,1960,measured: run record
+lstm,MSFT,secondary,1,250,50,226.38033167899997,run_record,cuda,yes,,2010,measured: run record
+lstm,MSFT,secondary,1,300,50,206.85206204399992,run_record,cuda,yes,,2060,measured: run record
+lstm,MSFT,secondary,1,350,50,206.0426693889999,run_record,cuda,yes,,2110,measured: run record
+lstm,MSFT,secondary,1,400,50,242.95535724,run_record,cuda,yes,,2160,measured: run record
+lstm,MSFT,secondary,1,450,50,216.2064811769999,run_record,cuda,yes,,2210,measured: run record
+lstm,MSFT,secondary,1,500,50,221.8214112210001,run_record,cuda,yes,,2260,measured: run record
+lstm,MSFT,secondary,1,550,50,292.9909811099999,run_record,cuda,yes,,2310,measured: run record
+lstm,MSFT,secondary,1,600,50,274.6742341250001,run_record,cuda,yes,,2360,measured: run record
+lstm,MSFT,secondary,1,650,50,268.84694944600005,run_record,cuda,yes,,2410,measured: run record
+lstm,MSFT,secondary,1,700,50,292.709507477,run_record,cuda,yes,,2460,measured: run record
+lstm,MSFT,secondary,1,750,6,45.90700390699999,run_record,cuda,yes,,2510,measured: run record
+lstm,AMZN,secondary,1,0,50,489.0286189780009,run_record,cuda,yes,,1760,measured: run record
+lstm,AMZN,secondary,1,50,50,460.9723031009989,run_record,cuda,yes,,1810,measured: run record
+lstm,AMZN,secondary,1,100,50,510.0321316329992,run_record,cuda,yes,,1860,measured: run record
+lstm,AMZN,secondary,1,150,50,424.77117254099903,run_record,cuda,yes,,1910,measured: run record
+lstm,AMZN,secondary,1,200,50,477.29864070499934,run_record,cuda,yes,,1960,measured: run record
+lstm,AMZN,secondary,1,250,50,511.8410218659992,run_record,cuda,yes,,2010,measured: run record
+lstm,AMZN,secondary,1,300,50,594.1959011950003,run_record,cuda,yes,,2060,measured: run record
+lstm,AMZN,secondary,1,350,50,534.2714941810009,run_record,cuda,yes,,2110,measured: run record
+lstm,AMZN,secondary,1,400,50,513.7879812709998,run_record,cuda,yes,,2160,measured: run record
+lstm,AMZN,secondary,1,450,50,476.5067942330006,run_record,cuda,yes,,2210,measured: run record
+lstm,AMZN,secondary,1,500,50,453.8270212940006,run_record,cuda,yes,,2260,measured: run record
+lstm,AMZN,secondary,1,550,50,568.211475787999,run_record,cuda,yes,,2310,measured: run record
+lstm,AMZN,secondary,1,600,50,445.2221978630005,run_record,cuda,yes,,2360,measured: run record
+lstm,AMZN,secondary,1,650,50,488.63032452399966,run_record,cuda,yes,,2410,measured: run record
+lstm,AMZN,secondary,1,700,50,613.6171969780007,run_record,cuda,yes,,2460,measured: run record
+lstm,AMZN,secondary,1,750,6,48.67324187399936,run_record,cuda,yes,,2510,measured: run record
+lstm,GOOGL,secondary,1,0,50,738.3008898989997,run_record,cpu,single_copy,,1760,measured: run record
+lstm,GOOGL,secondary,1,50,50,634.9681054029998,run_record,cpu,single_copy,,1810,measured: run record
+lstm,GOOGL,secondary,1,100,50,506.4465322410001,run_record,cpu,single_copy,,1860,measured: run record
+lstm,GOOGL,secondary,1,150,50,514.4922339409995,run_record,cpu,single_copy,,1910,measured: run record
+lstm,GOOGL,secondary,1,200,50,779.0884846999998,run_record,cpu,single_copy,,1960,measured: run record
+lstm,GOOGL,secondary,1,250,50,735.7168385039995,run_record,cpu,single_copy,,2010,measured: run record
+lstm,GOOGL,secondary,1,300,50,426.0,worker_log,cuda,single_copy,,2060,measured: worker log summary line
+lstm,GOOGL,secondary,1,350,50,556.0,worker_log,cuda,single_copy,,2110,measured: worker log summary line
+lstm,GOOGL,secondary,1,400,50,363.0,worker_log,cuda,single_copy,,2160,measured: worker log summary line
+lstm,GOOGL,secondary,1,450,50,230.0,worker_log,cuda,single_copy,,2210,measured: worker log summary line
+lstm,GOOGL,secondary,1,500,50,226.0,worker_log,cuda,single_copy,,2260,measured: worker log summary line
+lstm,GOOGL,secondary,1,550,50,231.0,worker_log,cuda,single_copy,,2310,measured: worker log summary line
+lstm,GOOGL,secondary,1,600,50,218.0,worker_log,cuda,single_copy,,2360,measured: worker log summary line
+lstm,GOOGL,secondary,1,650,50,304.0,worker_log,cuda,single_copy,,2410,measured: worker log summary line
+lstm,GOOGL,secondary,1,700,50,298.0,worker_log,cuda,single_copy,,2460,measured: worker log summary line
+lstm,GOOGL,secondary,1,750,6,40.0,worker_log,cuda,single_copy,,2510,measured: worker log summary line
+lstm,NVDA,secondary,1,0,50,145.02639740400082,run_record,cuda,yes,,1760,measured: run record
+lstm,NVDA,secondary,1,50,50,149.8830141410008,run_record,cuda,yes,,1810,measured: run record
+lstm,NVDA,secondary,1,100,50,163.60618383599922,run_record,cuda,yes,,1860,measured: run record
+lstm,NVDA,secondary,1,150,50,180.5971182940002,run_record,cuda,yes,2 copies,1910,measured: run record
+lstm,NVDA,secondary,1,200,50,131.96948043099928,run_record,cuda,yes,2 copies,1960,measured: run record
+lstm,NVDA,secondary,1,250,50,98.25006011000004,run_record,cuda,yes,2 copies,2010,measured: run record
+lstm,NVDA,secondary,1,300,50,104.16742886700013,run_record,cuda,yes,2 copies,2060,measured: run record
+lstm,NVDA,secondary,1,350,50,98.92485548499916,run_record,cuda,yes,2 copies,2110,measured: run record
+lstm,NVDA,secondary,1,400,50,111.29426068700012,run_record,cuda,yes,2 copies,2160,measured: run record
+lstm,NVDA,secondary,1,450,50,106.1370769210007,run_record,cuda,yes,2 copies,2210,measured: run record
+lstm,NVDA,secondary,1,500,50,134.7996462430001,run_record,cuda,yes,2 copies,2260,measured: run record
+lstm,NVDA,secondary,1,550,50,248.7254850850004,run_record,cuda,yes,2 copies,2310,measured: run record
+lstm,NVDA,secondary,1,600,50,243.17496456499973,run_record,cuda,yes,2 copies,2360,measured: run record
+lstm,NVDA,secondary,1,650,50,196.6735541649996,run_record,cuda,yes,2 copies,2410,measured: run record
+lstm,NVDA,secondary,1,700,50,257.4132928399995,run_record,cuda,yes,2 copies,2460,measured: run record
+lstm,NVDA,secondary,1,750,6,30.186475757000157,run_record,cuda,yes,2 copies,2510,measured: run record
+lstm,META,secondary,1,0,50,551.0,worker_log,cuda,single_copy,,1413,measured: worker log summary line
+lstm,META,secondary,1,50,50,531.0,worker_log,cuda,single_copy,,1463,measured: worker log summary line
+lstm,META,secondary,1,100,50,320.4079807959997,run_record,cuda,single_copy,,1513,measured: run record
+lstm,META,secondary,1,150,50,332.7481725079997,run_record,cuda,single_copy,,1563,measured: run record
+lstm,META,secondary,1,200,50,518.3322374640002,run_record,cuda,single_copy,,1613,measured: run record
+lstm,META,secondary,1,250,50,490.66405528,run_record,cuda,single_copy,,1663,measured: run record
+lstm,META,secondary,1,300,50,581.3178661379998,run_record,cuda,single_copy,,1713,measured: run record
+lstm,META,secondary,1,350,50,636.3917423170001,run_record,cuda,single_copy,,1763,measured: run record
+lstm,META,secondary,1,400,50,1000.7104690879996,run_record,cuda,single_copy,,1813,measured: run record
+lstm,META,secondary,1,450,50,892.2459731230001,run_record,cuda,single_copy,,1863,measured: run record
+lstm,META,secondary,1,500,50,851.266618437,run_record,cuda,single_copy,,1913,measured: run record
+lstm,META,secondary,1,550,50,637.0242650749997,run_record,cuda,single_copy,,1963,measured: run record
+lstm,META,secondary,1,600,50,11258.751583250005,run_record,cpu,yes,,2013,measured: run record
+lstm,META,secondary,1,650,50,14015.514835952,run_record,cpu,yes,,2063,measured: run record
+lstm,META,secondary,1,700,50,12884.04042527,run_record,cpu,yes,,2113,measured: run record
+lstm,META,secondary,1,750,6,1268.77744372,run_record,cpu,yes,,2163,measured: run record
+lstm,JPM,secondary,1,0,50,,missing,,,,1760,not recovered
+lstm,JPM,secondary,1,50,50,,missing,,,,1810,not recovered
+lstm,JPM,secondary,1,100,50,,missing,,,,1860,not recovered
+lstm,JPM,secondary,1,150,50,2486.0,worker_log,cuda,single_copy,,1910,measured: worker log summary line
+lstm,JPM,secondary,1,200,50,2582.0,worker_log,cuda,single_copy,,1960,measured: worker log summary line
+lstm,JPM,secondary,1,250,50,2775.0,worker_log,cuda,single_copy,,2010,measured: worker log summary line
+lstm,JPM,secondary,1,300,50,2371.0,worker_log,cuda,single_copy,,2060,measured: worker log summary line
+lstm,JPM,secondary,1,350,50,2606.0,worker_log,cuda,single_copy,,2110,measured: worker log summary line
+lstm,JPM,secondary,1,400,50,3205.0,worker_log,cuda,single_copy,,2160,measured: worker log summary line
+lstm,JPM,secondary,1,450,50,2537.0,worker_log,cuda,single_copy,,2210,measured: worker log summary line
+lstm,JPM,secondary,1,500,50,2893.0,worker_log,cuda,single_copy,,2260,measured: worker log summary line
+lstm,JPM,secondary,1,550,50,3184.0,worker_log,cuda,single_copy,,2310,measured: worker log summary line
+lstm,JPM,secondary,1,600,50,3342.0,worker_log,cuda,single_copy,,2360,measured: worker log summary line
+lstm,JPM,secondary,1,650,50,1780.8370941890005,run_record,cuda,single_copy,,2410,measured: run record
+lstm,JPM,secondary,1,700,50,1719.911259045,run_record,cuda,single_copy,,2460,measured: run record
+lstm,JPM,secondary,1,750,6,198.35397637999995,run_record,cuda,single_copy,,2510,measured: run record
+lstm,XOM,secondary,1,0,50,,missing,,,,1760,not recovered
+lstm,XOM,secondary,1,50,50,,missing,,,,1810,not recovered
+lstm,XOM,secondary,1,100,50,,missing,,,,1860,not recovered
+lstm,XOM,secondary,1,150,50,,missing,,,,1910,not recovered
+lstm,XOM,secondary,1,200,50,,missing,,,,1960,not recovered
+lstm,XOM,secondary,1,250,50,,missing,,,,2010,not recovered
+lstm,XOM,secondary,1,300,50,,missing,,,,2060,not recovered
+lstm,XOM,secondary,1,350,50,,missing,,,,2110,not recovered
+lstm,XOM,secondary,1,400,50,,missing,,,,2160,not recovered
+lstm,XOM,secondary,1,450,50,,missing,,,,2210,not recovered
+lstm,XOM,secondary,1,500,50,,missing,,,,2260,not recovered
+lstm,XOM,secondary,1,550,50,,missing,,,,2310,not recovered
+lstm,XOM,secondary,1,600,50,,missing,,,,2360,not recovered
+lstm,XOM,secondary,1,650,50,,missing,,,,2410,not recovered
+lstm,XOM,secondary,1,700,50,,missing,,,,2460,not recovered
+lstm,XOM,secondary,1,750,6,,missing,,,,2510,not recovered
+lstm,WMT,secondary,1,0,50,532.221311239,run_record,cuda,yes,,1760,measured: run record
+lstm,WMT,secondary,1,50,50,609.0654243580002,run_record,cuda,yes,,1810,measured: run record
+lstm,WMT,secondary,1,100,50,641.9936155190007,run_record,cuda,yes,,1860,measured: run record
+lstm,WMT,secondary,1,150,50,649.8537280599994,run_record,cuda,yes,,1910,measured: run record
+lstm,WMT,secondary,1,200,50,660.2329499980005,run_record,cuda,yes,,1960,measured: run record
+lstm,WMT,secondary,1,250,50,478.1805079800015,run_record,cuda,yes,,2010,measured: run record
+lstm,WMT,secondary,1,300,50,426.00473061999946,run_record,cuda,yes,,2060,measured: run record
+lstm,WMT,secondary,1,350,50,530.8065909540001,run_record,cuda,yes,,2110,measured: run record
+lstm,WMT,secondary,1,400,50,488.0698550440011,run_record,cuda,yes,,2160,measured: run record
+lstm,WMT,secondary,1,450,50,452.3056341299998,run_record,cuda,yes,,2210,measured: run record
+lstm,WMT,secondary,1,500,50,458.33844343999954,run_record,cuda,yes,,2260,measured: run record
+lstm,WMT,secondary,1,550,50,462.9479965589999,run_record,cuda,yes,,2310,measured: run record
+lstm,WMT,secondary,1,600,50,449.9354296850015,run_record,cuda,yes,,2360,measured: run record
+lstm,WMT,secondary,1,650,50,464.1173491789996,run_record,cuda,yes,,2410,measured: run record
+lstm,WMT,secondary,1,700,50,437.55062381100106,run_record,cuda,yes,,2460,measured: run record
+lstm,WMT,secondary,1,750,6,74.71340251900074,run_record,cuda,yes,,2510,measured: run record
+lstm,KO,secondary,1,0,50,871.5252526309996,run_record,cuda,yes,2 copies,1760,measured: run record
+lstm,KO,secondary,1,50,50,818.8411360239988,run_record,cuda,yes,2 copies,1810,measured: run record
+lstm,KO,secondary,1,100,50,835.4135966370013,run_record,cuda,yes,2 copies,1860,measured: run record
+lstm,KO,secondary,1,150,50,916.7295043209996,run_record,cuda,yes,2 copies,1910,measured: run record
+lstm,KO,secondary,1,200,50,802.2954072559987,run_record,cuda,yes,2 copies,1960,measured: run record
+lstm,KO,secondary,1,250,50,895.1308942129999,run_record,cuda,yes,2 copies,2010,measured: run record
+lstm,KO,secondary,1,300,50,1002.6880633700002,run_record,cuda,yes,2 copies,2060,measured: run record
+lstm,KO,secondary,1,350,50,921.1295078329996,run_record,cuda,yes,2 copies,2110,measured: run record
+lstm,KO,secondary,1,400,50,857.4824245660002,run_record,cuda,yes,2 copies,2160,measured: run record
+lstm,KO,secondary,1,450,50,902.462808397,run_record,cuda,yes,2 copies,2210,measured: run record
+lstm,KO,secondary,1,500,50,950.7073953990002,run_record,cuda,yes,2 copies,2260,measured: run record
+lstm,KO,secondary,1,550,50,1093.146618533,run_record,cuda,yes,2 copies,2310,measured: run record
+lstm,KO,secondary,1,600,50,951.430542306,run_record,cuda,yes,2 copies,2360,measured: run record
+lstm,KO,secondary,1,650,50,986.698361153,run_record,cuda,yes,2 copies,2410,measured: run record
+lstm,KO,secondary,1,700,50,1073.89030093,run_record,cuda,yes,2 copies,2460,measured: run record
+lstm,KO,secondary,1,750,6,104.70343653500096,run_record,cuda,single_copy,,2510,measured: run record
+patchtst,AAPL,primary,1,0,50,1482.958092143,run_record,cuda,single_copy,,3016,measured: run record
+patchtst,AAPL,primary,1,50,50,2162.8905923350003,run_record,cuda,single_copy,,3066,measured: run record
+patchtst,AAPL,primary,1,100,50,1924.7751406989992,run_record,cuda,single_copy,,3116,measured: run record
+patchtst,AAPL,primary,1,150,50,2146.107814813,run_record,cuda,single_copy,,3166,measured: run record
+patchtst,AAPL,primary,1,200,50,2267.582379399999,run_record,cuda,single_copy,,3216,measured: run record
+patchtst,AAPL,primary,1,250,50,2325.022218975,run_record,cuda,single_copy,,3266,measured: run record
+patchtst,AAPL,primary,1,300,50,1375.126217987,run_record,cpu,single_copy,,3316,measured: run record
+patchtst,AAPL,primary,1,350,50,1433.535501059,run_record,cpu,single_copy,,3366,measured: run record
+patchtst,AAPL,primary,1,400,50,1451.9592602490002,run_record,cpu,single_copy,,3416,measured: run record
+patchtst,AAPL,primary,1,450,50,1449.7749997379997,run_record,cpu,single_copy,,3466,measured: run record
+patchtst,AAPL,primary,1,500,50,1532.887594234,run_record,cpu,single_copy,,3516,measured: run record
+patchtst,AAPL,primary,1,550,50,2276.1248187250003,run_record,cuda,single_copy,,3566,measured: run record
+patchtst,AAPL,primary,1,600,50,2139.076352426,run_record,cuda,single_copy,,3616,measured: run record
+patchtst,AAPL,primary,1,650,50,2257.1431479190005,run_record,cuda,single_copy,,3666,measured: run record
+patchtst,AAPL,primary,1,700,50,2179.0499135289992,run_record,cuda,single_copy,,3716,measured: run record
+patchtst,AAPL,primary,1,750,5,199.33360660600056,run_record,cuda,single_copy,,3766,measured: run record
+patchtst,MSFT,primary,1,0,50,1862.129472455,run_record,cpu,single_copy,,3016,measured: run record
+patchtst,MSFT,primary,1,50,50,2230.9756791009995,run_record,cpu,single_copy,,3066,measured: run record
+patchtst,MSFT,primary,1,100,50,2341.7982730700005,run_record,cpu,single_copy,,3116,measured: run record
+patchtst,MSFT,primary,1,150,50,2888.444233866001,run_record,cpu,single_copy,,3166,measured: run record
+patchtst,MSFT,primary,1,200,50,2729.7426478060006,run_record,cpu,single_copy,,3216,measured: run record
+patchtst,MSFT,primary,1,250,50,2605.3768571859982,run_record,cpu,single_copy,,3266,measured: run record
+patchtst,MSFT,primary,1,300,50,2505.839732591001,run_record,cpu,single_copy,,3316,measured: run record
+patchtst,MSFT,primary,1,350,50,2294.6044728840025,run_record,cpu,single_copy,,3366,measured: run record
+patchtst,MSFT,primary,1,400,50,2054.683046839,run_record,cpu,single_copy,,3416,measured: run record
+patchtst,MSFT,primary,1,450,50,1872.8579191670012,run_record,cpu,single_copy,,3466,measured: run record
+patchtst,MSFT,primary,1,500,50,2013.2568818189995,run_record,cpu,single_copy,,3516,measured: run record
+patchtst,MSFT,primary,1,550,50,2227.186958322,run_record,cpu,single_copy,,3566,measured: run record
+patchtst,MSFT,primary,1,600,50,2087.3722628020005,run_record,cpu,single_copy,,3616,measured: run record
+patchtst,MSFT,primary,1,650,50,2024.290763943999,run_record,cpu,single_copy,,3666,measured: run record
+patchtst,MSFT,primary,1,700,50,2163.9372907259994,run_record,cpu,single_copy,,3716,measured: run record
+patchtst,MSFT,primary,1,750,5,235.0757234909997,run_record,cpu,single_copy,,3766,measured: run record
+patchtst,AMZN,primary,1,0,50,7437.97852552,run_record,cpu,yes,,3016,measured: run record
+patchtst,AMZN,primary,1,50,50,7447.962002944,run_record,cpu,yes,,3066,measured: run record
+patchtst,AMZN,primary,1,100,50,7643.029624296001,run_record,cpu,yes,,3116,measured: run record
+patchtst,AMZN,primary,1,150,50,8869.510860317001,run_record,cpu,yes,,3166,measured: run record
+patchtst,AMZN,primary,1,200,50,8297.732845851002,run_record,cpu,yes,,3216,measured: run record
+patchtst,AMZN,primary,1,250,50,17951.996067300002,run_record,cpu,single_copy,,3266,measured: run record
+patchtst,AMZN,primary,1,300,50,15635.832889699996,run_record,cpu,single_copy,,3316,measured: run record
+patchtst,AMZN,primary,1,350,50,16807.213704099995,run_record,cpu,single_copy,,3366,measured: run record
+patchtst,AMZN,primary,1,400,50,17202.757655500012,run_record,cpu,single_copy,,3416,measured: run record
+patchtst,AMZN,primary,1,450,50,11744.565864899996,run_record,cpu,single_copy,,3466,measured: run record
+patchtst,AMZN,primary,1,500,50,9669.437304699995,run_record,cpu,single_copy,,3516,measured: run record
+patchtst,AMZN,primary,1,550,50,10139.014540999997,run_record,cpu,single_copy,,3566,measured: run record
+patchtst,AMZN,primary,1,600,50,9890.656357700003,run_record,cpu,single_copy,,3616,measured: run record
+patchtst,AMZN,primary,1,650,50,9894.416531199997,run_record,cpu,single_copy,,3666,measured: run record
+patchtst,AMZN,primary,1,700,50,10043.509877600009,run_record,cpu,single_copy,,3716,measured: run record
+patchtst,AMZN,primary,1,750,5,1083.080607300013,run_record,cpu,single_copy,,3766,measured: run record
+patchtst,GOOGL,primary,1,0,50,4318.7617970460005,run_record_ambiguous,cpu/cuda,no,"3 copies, 2160-4331 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,50,50,3581.020002829003,run_record_ambiguous,cpu/cuda,no,"2 copies, 2249-4913 s",3066,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,100,50,3990.554814828,run_record_ambiguous,cpu/cuda,no,"2 copies, 2602-5380 s",3116,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,150,50,4014.735045236,run_record_ambiguous,cpu/cuda,no,"2 copies, 2573-5457 s",3166,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,200,50,4031.142094286002,run_record_ambiguous,cpu/cuda,no,"2 copies, 2568-5495 s",3216,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,250,50,3784.3107128269994,run_record_ambiguous,cpu/cuda,no,"2 copies, 2463-5105 s",3266,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,300,50,3543.1114201335004,run_record_ambiguous,cpu/cuda,no,"2 copies, 2247-4840 s",3316,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,350,50,3547.647364489003,run_record_ambiguous,cpu/cuda,no,"2 copies, 2276-4819 s",3366,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,primary,1,400,50,2454.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+patchtst,GOOGL,primary,1,450,50,2634.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+patchtst,GOOGL,primary,1,500,50,2687.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+patchtst,GOOGL,primary,1,550,50,2486.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+patchtst,GOOGL,primary,1,600,50,2392.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+patchtst,GOOGL,primary,1,650,50,2576.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+patchtst,GOOGL,primary,1,700,50,3313.889447658,run_record,cpu,single_copy,,3716,measured: run record
+patchtst,GOOGL,primary,1,750,5,302.700078166,run_record,cpu,single_copy,,3766,measured: run record
+patchtst,NVDA,primary,1,0,50,2747.537623703,run_record,cuda,single_copy,,3016,measured: run record
+patchtst,NVDA,primary,1,50,50,2705.0844474530004,run_record,cuda,single_copy,,3066,measured: run record
+patchtst,NVDA,primary,1,100,50,2865.357232298,run_record,cuda,single_copy,,3116,measured: run record
+patchtst,NVDA,primary,1,150,50,3209.1487995670013,run_record,cuda,single_copy,,3166,measured: run record
+patchtst,NVDA,primary,1,200,50,3060.113081175001,run_record,cuda,single_copy,,3216,measured: run record
+patchtst,NVDA,primary,1,250,50,3070.513424743001,run_record,cuda,single_copy,,3266,measured: run record
+patchtst,NVDA,primary,1,300,50,2924.371143351,run_record,cuda,single_copy,,3316,measured: run record
+patchtst,NVDA,primary,1,350,50,2526.9746365460014,run_record,cuda,single_copy,,3366,measured: run record
+patchtst,NVDA,primary,1,400,50,1959.4352218460008,run_record,cuda,single_copy,,3416,measured: run record
+patchtst,NVDA,primary,1,450,50,1690.5870141250016,run_record,cuda,single_copy,,3466,measured: run record
+patchtst,NVDA,primary,1,500,50,1843.558282463,run_record,cuda,single_copy,,3516,measured: run record
+patchtst,NVDA,primary,1,550,50,1683.4318947480024,run_record,cuda,single_copy,,3566,measured: run record
+patchtst,NVDA,primary,1,600,50,1412.9052720439977,run_record,cuda,single_copy,,3616,measured: run record
+patchtst,NVDA,primary,1,650,50,1367.2342858670015,run_record,cuda,single_copy,,3666,measured: run record
+patchtst,NVDA,primary,1,700,50,1396.7158656790052,run_record,cuda,single_copy,,3716,measured: run record
+patchtst,NVDA,primary,1,750,5,135.32011666000471,run_record,cuda,single_copy,,3766,measured: run record
+patchtst,META,primary,1,0,50,3411.047541404,run_record,cuda,single_copy,,2739,measured: run record
+patchtst,META,primary,1,50,50,3361.2458429150006,run_record,cuda,single_copy,,2789,measured: run record
+patchtst,META,primary,1,100,50,3401.716328794,run_record,cuda,single_copy,,2839,measured: run record
+patchtst,META,primary,1,150,50,3299.8109137930005,run_record,cuda,single_copy,,2889,measured: run record
+patchtst,META,primary,1,200,50,3175.467867091,run_record,cuda,single_copy,,2939,measured: run record
+patchtst,META,primary,1,250,50,3043.4085809360004,run_record,cuda,single_copy,,2989,measured: run record
+patchtst,META,primary,1,300,50,2688.958921220001,run_record,cuda,single_copy,,3039,measured: run record
+patchtst,META,primary,1,350,50,2037.380949268001,run_record,cuda,single_copy,,3089,measured: run record
+patchtst,META,primary,1,400,50,2044.0985738060008,run_record,cuda,single_copy,,3139,measured: run record
+patchtst,META,primary,1,450,50,2063.9053229650017,run_record,cuda,single_copy,,3189,measured: run record
+patchtst,META,primary,1,500,50,2204.646959397,run_record,cuda,single_copy,,3239,measured: run record
+patchtst,META,primary,1,550,50,2004.3043282730032,run_record,cuda,single_copy,,3289,measured: run record
+patchtst,META,primary,1,600,50,2001.1187220660067,run_record,cuda,single_copy,,3339,measured: run record
+patchtst,META,primary,1,650,35,1246.6351701029998,run_record,cuda,single_copy,,3389,measured: run record
+patchtst,JPM,primary,1,0,50,1664.5983186369997,run_record,cuda,single_copy,,3016,measured: run record
+patchtst,JPM,primary,1,50,50,1624.1510409960028,run_record,cuda,single_copy,,3066,measured: run record
+patchtst,JPM,primary,1,100,50,1521.5888514519977,run_record,cuda,single_copy,,3116,measured: run record
+patchtst,JPM,primary,1,150,50,1449.7020181789994,run_record,cuda,single_copy,,3166,measured: run record
+patchtst,JPM,primary,1,200,50,1534.887694269004,run_record,cuda,single_copy,,3216,measured: run record
+patchtst,JPM,primary,1,250,50,1474.0758049760043,run_record,cuda,single_copy,,3266,measured: run record
+patchtst,JPM,primary,1,300,50,1638.08750881,run_record,cuda,single_copy,,3316,measured: run record
+patchtst,JPM,primary,1,350,50,1627.4879279279994,run_record,cuda,single_copy,,3366,measured: run record
+patchtst,JPM,primary,1,400,50,1581.1950829530033,run_record,cuda,single_copy,,3416,measured: run record
+patchtst,JPM,primary,1,450,50,1370.3807138710035,run_record,cuda,single_copy,,3466,measured: run record
+patchtst,JPM,primary,1,500,50,1385.7196044340017,run_record,cuda,single_copy,,3516,measured: run record
+patchtst,JPM,primary,1,550,50,1556.0095508189988,run_record,cuda,single_copy,,3566,measured: run record
+patchtst,JPM,primary,1,600,50,1597.6415642979991,run_record,cuda,single_copy,,3616,measured: run record
+patchtst,JPM,primary,1,650,50,1653.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+patchtst,JPM,primary,1,700,50,1771.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+patchtst,JPM,primary,1,750,5,162.0,worker_log,cuda,single_copy,,3766,measured: worker log summary line
+patchtst,XOM,primary,1,0,50,3203.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+patchtst,XOM,primary,1,50,50,3136.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+patchtst,XOM,primary,1,100,50,3425.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+patchtst,XOM,primary,1,150,50,3443.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+patchtst,XOM,primary,1,200,50,,missing,,,,3216,not recovered
+patchtst,XOM,primary,1,250,50,,missing,,,,3266,not recovered
+patchtst,XOM,primary,1,300,50,,missing,,,,3316,not recovered
+patchtst,XOM,primary,1,350,50,,missing,,,,3366,not recovered
+patchtst,XOM,primary,1,400,50,,missing,,,,3416,not recovered
+patchtst,XOM,primary,1,450,50,,missing,,,,3466,not recovered
+patchtst,XOM,primary,1,500,50,10899.823737641,run_record,cpu,yes,,3516,measured: run record
+patchtst,XOM,primary,1,550,50,9322.910067413,run_record,cpu,yes,,3566,measured: run record
+patchtst,XOM,primary,1,600,50,10232.067673552,run_record,cpu,yes,,3616,measured: run record
+patchtst,XOM,primary,1,650,50,7046.897579682998,run_record,cpu,yes,,3666,measured: run record
+patchtst,XOM,primary,1,700,50,9717.837332543,run_record,cpu,yes,,3716,measured: run record
+patchtst,XOM,primary,1,750,5,944.7721406180008,run_record,cpu,yes,2 copies,3766,measured: run record
+patchtst,WMT,primary,1,0,50,2759.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+patchtst,WMT,primary,1,50,50,2717.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+patchtst,WMT,primary,1,100,50,,missing,,,,3116,not recovered
+patchtst,WMT,primary,1,150,50,,missing,,,,3166,not recovered
+patchtst,WMT,primary,1,200,50,,missing,,,,3216,not recovered
+patchtst,WMT,primary,1,250,50,,missing,,,,3266,not recovered
+patchtst,WMT,primary,1,300,50,,missing,,,,3316,not recovered
+patchtst,WMT,primary,1,350,50,,missing,,,,3366,not recovered
+patchtst,WMT,primary,1,400,50,,missing,,,,3416,not recovered
+patchtst,WMT,primary,1,450,50,,missing,,,,3466,not recovered
+patchtst,WMT,primary,1,500,50,5192.060855451,run_record,cpu,yes,2 copies,3516,measured: run record
+patchtst,WMT,primary,1,550,50,6382.632068223,run_record,cpu,yes,,3566,measured: run record
+patchtst,WMT,primary,1,600,50,3829.003322686,run_record,cpu,yes,,3616,measured: run record
+patchtst,WMT,primary,1,650,50,5698.738527680995,run_record,cpu,yes,,3666,measured: run record
+patchtst,WMT,primary,1,700,50,2937.378010405002,run_record,cpu,yes,,3716,measured: run record
+patchtst,WMT,primary,1,750,5,454.1467618180032,run_record,cpu,yes,,3766,measured: run record
+patchtst,KO,primary,1,0,50,1990.210018607,run_record,cpu,yes,2 copies,3016,measured: run record
+patchtst,KO,primary,1,50,50,2911.4562162779985,run_record,cpu,yes,,3066,measured: run record
+patchtst,KO,primary,1,100,50,3015.062127858,run_record,cpu,yes,,3116,measured: run record
+patchtst,KO,primary,1,150,50,2345.115667405,run_record,cpu,yes,,3166,measured: run record
+patchtst,KO,primary,1,200,50,2420.162358973997,run_record,cpu,yes,,3216,measured: run record
+patchtst,KO,primary,1,250,50,2333.694297363,run_record,cpu,yes,,3266,measured: run record
+patchtst,KO,primary,1,300,50,2484.7289682150004,run_record,cpu,yes,,3316,measured: run record
+patchtst,KO,primary,1,350,50,2901.3693198960027,run_record,cpu,yes,,3366,measured: run record
+patchtst,KO,primary,1,400,50,2739.4997919099987,run_record,cpu,yes,,3416,measured: run record
+patchtst,KO,primary,1,450,50,2765.4569529690016,run_record,cpu,yes,,3466,measured: run record
+patchtst,KO,primary,1,500,50,2567.267907873,run_record,cpu,yes,,3516,measured: run record
+patchtst,KO,primary,1,550,50,3202.092925537001,run_record,cpu,yes,,3566,measured: run record
+patchtst,KO,primary,1,600,50,3252.3450790199995,run_record,cpu,yes,,3616,measured: run record
+patchtst,KO,primary,1,650,50,2914.04475208,run_record,cpu,yes,,3666,measured: run record
+patchtst,KO,primary,1,700,50,3153.826366585,run_record,cpu,yes,,3716,measured: run record
+patchtst,KO,primary,1,750,5,305.33719871100004,run_record,cpu,yes,,3766,measured: run record
+patchtst,AAPL,primary,5,0,50,4473.508199718501,run_record_ambiguous,cpu,no,"2 copies, 1902-7045 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,AAPL,primary,5,50,50,2052.3905880280004,run_record,cpu,yes,,3066,measured: run record
+patchtst,AAPL,primary,5,100,50,2257.6844471899994,run_record,cpu,yes,,3116,measured: run record
+patchtst,AAPL,primary,5,150,50,2161.202412748,run_record,cpu,yes,,3166,measured: run record
+patchtst,AAPL,primary,5,200,50,2138.068058487999,run_record,cpu,yes,,3216,measured: run record
+patchtst,AAPL,primary,5,250,50,2142.617335297,run_record,cpu,yes,,3266,measured: run record
+patchtst,AAPL,primary,5,300,50,2479.837922134,run_record,cpu,yes,,3316,measured: run record
+patchtst,AAPL,primary,5,350,50,2358.8152899610013,run_record,cpu,yes,,3366,measured: run record
+patchtst,AAPL,primary,5,400,50,2457.783252645,run_record,cpu,yes,,3416,measured: run record
+patchtst,AAPL,primary,5,450,50,2616.037952352999,run_record,cpu,yes,,3466,measured: run record
+patchtst,AAPL,primary,5,500,50,2722.5814666570004,run_record,cpu,yes,,3516,measured: run record
+patchtst,AAPL,primary,5,550,50,2471.9428380559984,run_record,cpu,yes,,3566,measured: run record
+patchtst,AAPL,primary,5,600,50,2649.3358421289995,run_record,cpu,yes,,3616,measured: run record
+patchtst,AAPL,primary,5,650,50,2688.412715915998,run_record,cpu,yes,,3666,measured: run record
+patchtst,AAPL,primary,5,700,50,2670.0925739820013,run_record,cpu,yes,,3716,measured: run record
+patchtst,AAPL,primary,5,750,1,51.36194940399582,run_record,cpu,yes,,3766,measured: run record
+patchtst,MSFT,primary,5,0,50,3532.9739779215,run_record_ambiguous,cpu,no,"2 copies, 1516-5550 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,MSFT,primary,5,50,50,5148.880927114999,run_record_ambiguous,cpu,no,"2 copies, 1589-8709 s",3066,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,MSFT,primary,5,100,50,1962.373716887,run_record,cpu,yes,,3116,measured: run record
+patchtst,MSFT,primary,5,150,50,2252.06907255,run_record,cpu,yes,,3166,measured: run record
+patchtst,MSFT,primary,5,200,50,2159.740101079,run_record,cpu,yes,,3216,measured: run record
+patchtst,MSFT,primary,5,250,50,1877.268603501001,run_record,cpu,yes,,3266,measured: run record
+patchtst,MSFT,primary,5,300,50,1715.6778396090012,run_record,cpu,yes,,3316,measured: run record
+patchtst,MSFT,primary,5,350,50,1790.4783993440014,run_record,cpu,yes,,3366,measured: run record
+patchtst,MSFT,primary,5,400,50,2247.743180102998,run_record,cpu,yes,,3416,measured: run record
+patchtst,MSFT,primary,5,450,50,1962.0203002660016,run_record,cpu,yes,,3466,measured: run record
+patchtst,MSFT,primary,5,500,50,2267.494594476,run_record,cpu,yes,,3516,measured: run record
+patchtst,MSFT,primary,5,550,50,2255.1072509160003,run_record,cpu,yes,,3566,measured: run record
+patchtst,MSFT,primary,5,600,50,2156.788560937999,run_record,cpu,yes,,3616,measured: run record
+patchtst,MSFT,primary,5,650,50,2064.0994622450016,run_record,cpu,yes,,3666,measured: run record
+patchtst,MSFT,primary,5,700,50,2120.8674748369995,run_record,cpu,yes,,3716,measured: run record
+patchtst,MSFT,primary,5,750,1,36.90888989999803,run_record,cpu,yes,,3766,measured: run record
+patchtst,AMZN,primary,5,0,50,18308.26260310001,run_record,cpu,single_copy,,3016,measured: run record
+patchtst,AMZN,primary,5,50,50,18358.206046000007,run_record,cpu,single_copy,,3066,measured: run record
+patchtst,AMZN,primary,5,100,50,7082.118788485,run_record,cpu,yes,,3116,measured: run record
+patchtst,AMZN,primary,5,150,50,9446.366182857,run_record,cpu,yes,,3166,measured: run record
+patchtst,AMZN,primary,5,200,50,5744.266921541001,run_record,cpu,yes,,3216,measured: run record
+patchtst,AMZN,primary,5,250,50,9317.856142852,run_record,cpu,yes,,3266,measured: run record
+patchtst,AMZN,primary,5,300,50,6618.739990303,run_record,cpu,yes,,3316,measured: run record
+patchtst,AMZN,primary,5,350,50,5774.791913625,run_record,cpu,yes,,3366,measured: run record
+patchtst,AMZN,primary,5,400,50,7332.994214501,run_record,cpu,yes,,3416,measured: run record
+patchtst,AMZN,primary,5,450,50,5140.281515748,run_record,cpu,yes,,3466,measured: run record
+patchtst,AMZN,primary,5,500,50,7653.888953892005,run_record,cpu,yes,,3516,measured: run record
+patchtst,AMZN,primary,5,550,50,8263.663715866001,run_record,cpu,yes,,3566,measured: run record
+patchtst,AMZN,primary,5,600,50,8170.880367102,run_record,cpu,yes,,3616,measured: run record
+patchtst,AMZN,primary,5,650,50,8422.601919026001,run_record,cpu,yes,,3666,measured: run record
+patchtst,AMZN,primary,5,700,50,8332.923643905,run_record,cpu,yes,,3716,measured: run record
+patchtst,AMZN,primary,5,750,1,183.06142254500003,run_record,cpu,yes,,3766,measured: run record
+patchtst,GOOGL,primary,5,0,50,9180.2869449,run_record,cpu,single_copy,,3016,measured: run record
+patchtst,GOOGL,primary,5,50,50,9661.220887300004,run_record,cpu,single_copy,,3066,measured: run record
+patchtst,GOOGL,primary,5,100,50,10874.468392899988,run_record,cpu,single_copy,,3116,measured: run record
+patchtst,GOOGL,primary,5,150,50,11606.030615100026,run_record,cpu,single_copy,,3166,measured: run record
+patchtst,GOOGL,primary,5,200,50,11399.247500700005,run_record,cpu,single_copy,,3216,measured: run record
+patchtst,GOOGL,primary,5,250,50,4201.626187067999,run_record,cpu,yes,,3266,measured: run record
+patchtst,GOOGL,primary,5,300,50,3672.045395314002,run_record,cpu,yes,,3316,measured: run record
+patchtst,GOOGL,primary,5,350,50,3474.652344357997,run_record,cpu,yes,,3366,measured: run record
+patchtst,GOOGL,primary,5,400,50,4255.065255085003,run_record,cpu,yes,,3416,measured: run record
+patchtst,GOOGL,primary,5,450,50,4175.211951802998,run_record,cpu,yes,,3466,measured: run record
+patchtst,GOOGL,primary,5,500,50,4316.724025816999,run_record,cpu,yes,,3516,measured: run record
+patchtst,GOOGL,primary,5,550,50,4528.406771848,run_record,cpu,yes,,3566,measured: run record
+patchtst,GOOGL,primary,5,600,50,4491.466285115999,run_record,cpu,yes,,3616,measured: run record
+patchtst,GOOGL,primary,5,650,50,4551.836182008,run_record,cpu,yes,,3666,measured: run record
+patchtst,GOOGL,primary,5,700,50,4753.560742852001,run_record,cpu,yes,,3716,measured: run record
+patchtst,GOOGL,primary,5,750,1,101.09166473700004,run_record,cpu,yes,,3766,measured: run record
+patchtst,NVDA,primary,5,0,50,8896.383422400017,run_record,cpu,single_copy,,3016,measured: run record
+patchtst,NVDA,primary,5,50,50,9145.279906800017,run_record,cpu,single_copy,,3066,measured: run record
+patchtst,NVDA,primary,5,100,50,5889.2372794055045,run_record_ambiguous,cpu,no,"2 copies, 2364-9415 s",3116,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,NVDA,primary,5,150,50,6574.7282797855005,run_record_ambiguous,cpu,no,"2 copies, 2641-10508 s",3166,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,NVDA,primary,5,200,50,6905.145394558993,run_record_ambiguous,cpu,no,"2 copies, 2777-11033 s",3216,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,NVDA,primary,5,250,50,2267.9597088590017,run_record,cpu,yes,,3266,measured: run record
+patchtst,NVDA,primary,5,300,50,2123.634709146998,run_record,cpu,yes,,3316,measured: run record
+patchtst,NVDA,primary,5,350,50,2619.014475936001,run_record,cpu,yes,,3366,measured: run record
+patchtst,NVDA,primary,5,400,50,3291.167636561997,run_record,cpu,yes,,3416,measured: run record
+patchtst,NVDA,primary,5,450,50,3327.4747252669986,run_record,cpu,yes,,3466,measured: run record
+patchtst,NVDA,primary,5,500,50,3492.862126351998,run_record,cpu,yes,,3516,measured: run record
+patchtst,NVDA,primary,5,550,50,3432.1583325929987,run_record,cpu,yes,,3566,measured: run record
+patchtst,NVDA,primary,5,600,50,3332.734753251001,run_record,cpu,yes,,3616,measured: run record
+patchtst,NVDA,primary,5,650,50,3670.217998623,run_record,cpu,yes,,3666,measured: run record
+patchtst,NVDA,primary,5,700,50,3824.64826093,run_record,cpu,yes,,3716,measured: run record
+patchtst,NVDA,primary,5,750,1,112.41954350100012,run_record,cpu,yes,,3766,measured: run record
+patchtst,META,primary,5,0,50,7909.882989687001,run_record,cpu,yes,,2739,measured: run record
+patchtst,META,primary,5,50,50,5276.195386572001,run_record,cpu,yes,,2789,measured: run record
+patchtst,META,primary,5,100,50,8953.868540843,run_record,cpu,yes,,2839,measured: run record
+patchtst,META,primary,5,150,50,6645.888012989,run_record,cpu,yes,,2889,measured: run record
+patchtst,META,primary,5,200,50,4995.288110671001,run_record,cpu,yes,,2939,measured: run record
+patchtst,META,primary,5,250,50,6830.521124582001,run_record,cpu,yes,,2989,measured: run record
+patchtst,META,primary,5,300,50,4767.5051310300005,run_record,cpu,yes,,3039,measured: run record
+patchtst,META,primary,5,350,50,8191.370543878002,run_record,cpu,yes,,3089,measured: run record
+patchtst,META,primary,5,400,50,7653.875602618002,run_record,cpu,yes,,3139,measured: run record
+patchtst,META,primary,5,450,50,8714.050494483003,run_record,cpu,yes,,3189,measured: run record
+patchtst,META,primary,5,500,50,8347.420070976,run_record,cpu,yes,,3239,measured: run record
+patchtst,META,primary,5,550,50,8525.761640998999,run_record,cpu,yes,,3289,measured: run record
+patchtst,META,primary,5,600,50,8805.759984612001,run_record,cpu,yes,,3339,measured: run record
+patchtst,META,primary,5,650,31,6269.130925173,run_record,cpu,yes,,3389,measured: run record
+patchtst,JPM,primary,5,0,50,4290.916884578499,run_record_ambiguous,cpu,no,"2 copies, 1855-6727 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,50,50,4134.9604679264885,run_record_ambiguous,cpu,no,"2 copies, 1986-6284 s",3066,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,100,50,3841.955641608,run_record_ambiguous,cpu,no,"2 copies, 1822-5862 s",3116,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,150,50,3583.023393640493,run_record_ambiguous,cpu,no,"2 copies, 1706-5460 s",3166,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,200,50,3742.179538429504,run_record_ambiguous,cpu,no,"2 copies, 1788-5696 s",3216,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,250,50,3283.834432789996,run_record_ambiguous,cpu,no,"2 copies, 1533-5034 s",3266,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,300,50,3412.664829587992,run_record_ambiguous,cpu,no,"2 copies, 1664-5161 s",3316,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,350,50,3294.888503697003,run_record_ambiguous,cpu,no,"2 copies, 1571-5019 s",3366,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,400,50,3324.2973987365003,run_record_ambiguous,cpu,no,"2 copies, 1592-5056 s",3416,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,450,50,4219.074937540497,run_record_ambiguous,cpu,no,"2 copies, 1671-6767 s",3466,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,JPM,primary,5,500,50,1522.5190328180006,run_record,cpu,yes,,3516,measured: run record
+patchtst,JPM,primary,5,550,50,1769.567822299,run_record,cpu,yes,,3566,measured: run record
+patchtst,JPM,primary,5,600,50,1712.6560954909992,run_record,cpu,yes,,3616,measured: run record
+patchtst,JPM,primary,5,650,50,1601.5769219580002,run_record,cpu,yes,,3666,measured: run record
+patchtst,JPM,primary,5,700,50,1705.5159215890003,run_record,cpu,yes,,3716,measured: run record
+patchtst,JPM,primary,5,750,1,77.7875712,run_record,cpu,yes,,3766,measured: run record
+patchtst,XOM,primary,5,0,50,3703.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+patchtst,XOM,primary,5,50,50,3587.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+patchtst,XOM,primary,5,100,50,3762.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+patchtst,XOM,primary,5,150,50,1933.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+patchtst,XOM,primary,5,200,50,2438.0,worker_log,cuda,single_copy,,3216,measured: worker log summary line
+patchtst,XOM,primary,5,250,50,2337.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+patchtst,XOM,primary,5,300,50,2526.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+patchtst,XOM,primary,5,350,50,2534.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+patchtst,XOM,primary,5,400,50,2431.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+patchtst,XOM,primary,5,450,50,2629.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+patchtst,XOM,primary,5,500,50,2498.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+patchtst,XOM,primary,5,550,50,2544.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+patchtst,XOM,primary,5,600,50,2437.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+patchtst,XOM,primary,5,650,50,2242.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+patchtst,XOM,primary,5,700,50,2189.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+patchtst,XOM,primary,5,750,1,40.0,worker_log,cuda,single_copy,,3766,measured: worker log summary line
+patchtst,WMT,primary,5,0,50,7228.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+patchtst,WMT,primary,5,50,50,3974.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+patchtst,WMT,primary,5,100,50,2579.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+patchtst,WMT,primary,5,150,50,2156.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+patchtst,WMT,primary,5,200,50,2226.0,worker_log,cuda,single_copy,,3216,measured: worker log summary line
+patchtst,WMT,primary,5,250,50,2509.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+patchtst,WMT,primary,5,300,50,2380.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+patchtst,WMT,primary,5,350,50,2203.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+patchtst,WMT,primary,5,400,50,2418.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+patchtst,WMT,primary,5,450,50,2282.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+patchtst,WMT,primary,5,500,50,2526.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+patchtst,WMT,primary,5,550,50,2952.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+patchtst,WMT,primary,5,600,50,3031.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+patchtst,WMT,primary,5,650,50,3217.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+patchtst,WMT,primary,5,700,50,3119.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+patchtst,WMT,primary,5,750,1,67.0,worker_log,cuda,single_copy,,3766,measured: worker log summary line
+patchtst,KO,primary,5,0,50,6251.0,worker_log,cuda,single_copy,,3016,measured: worker log summary line
+patchtst,KO,primary,5,50,50,4196.0,worker_log,cuda,single_copy,,3066,measured: worker log summary line
+patchtst,KO,primary,5,100,50,1865.0,worker_log,cuda,single_copy,,3116,measured: worker log summary line
+patchtst,KO,primary,5,150,50,1715.0,worker_log,cuda,single_copy,,3166,measured: worker log summary line
+patchtst,KO,primary,5,200,50,1546.0,worker_log,cuda,single_copy,,3216,measured: worker log summary line
+patchtst,KO,primary,5,250,50,1364.0,worker_log,cuda,single_copy,,3266,measured: worker log summary line
+patchtst,KO,primary,5,300,50,1457.0,worker_log,cuda,single_copy,,3316,measured: worker log summary line
+patchtst,KO,primary,5,350,50,1695.0,worker_log,cuda,single_copy,,3366,measured: worker log summary line
+patchtst,KO,primary,5,400,50,1697.0,worker_log,cuda,single_copy,,3416,measured: worker log summary line
+patchtst,KO,primary,5,450,50,1680.0,worker_log,cuda,single_copy,,3466,measured: worker log summary line
+patchtst,KO,primary,5,500,50,1948.0,worker_log,cuda,single_copy,,3516,measured: worker log summary line
+patchtst,KO,primary,5,550,50,2017.0,worker_log,cuda,single_copy,,3566,measured: worker log summary line
+patchtst,KO,primary,5,600,50,2198.0,worker_log,cuda,single_copy,,3616,measured: worker log summary line
+patchtst,KO,primary,5,650,50,2099.0,worker_log,cuda,single_copy,,3666,measured: worker log summary line
+patchtst,KO,primary,5,700,50,2126.0,worker_log,cuda,single_copy,,3716,measured: worker log summary line
+patchtst,KO,primary,5,750,1,39.0,worker_log,cuda,single_copy,,3766,measured: worker log summary line
+patchtst,AAPL,primary,21,0,50,3631.553256111,run_record_ambiguous,cpu,no,"2 copies, 1502-5761 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,AAPL,primary,21,50,50,4848.326536080998,run_record_ambiguous,cpu,no,"2 copies, 1445-8251 s",3066,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,AAPL,primary,21,100,50,1536.7129825049997,run_record,cpu,single_copy,,3116,measured: run record
+patchtst,AAPL,primary,21,150,50,1620.1541099930037,run_record,cpu,single_copy,,3166,measured: run record
+patchtst,AAPL,primary,21,200,50,1598.6425953989965,run_record,cpu,single_copy,,3216,measured: run record
+patchtst,AAPL,primary,21,250,50,1438.4195921380017,run_record,cpu,single_copy,,3266,measured: run record
+patchtst,AAPL,primary,21,300,50,1743.8665807009966,run_record,cpu,single_copy,,3316,measured: run record
+patchtst,AAPL,primary,21,350,50,7552.309368999999,run_record,cpu,single_copy,,3366,measured: run record
+patchtst,AAPL,primary,21,400,50,7867.754366000005,run_record,cpu,single_copy,,3416,measured: run record
+patchtst,AAPL,primary,21,450,50,7846.392129300002,run_record,cpu,single_copy,,3466,measured: run record
+patchtst,AAPL,primary,21,500,50,8066.283280000003,run_record,cpu,single_copy,,3516,measured: run record
+patchtst,AAPL,primary,21,550,50,6902.0729145000005,run_record,cpu,single_copy,,3566,measured: run record
+patchtst,AAPL,primary,21,600,50,6819.766122599998,run_record,cpu,single_copy,,3616,measured: run record
+patchtst,AAPL,primary,21,650,50,8186.541373499997,run_record,cpu,single_copy,,3666,measured: run record
+patchtst,AAPL,primary,21,700,35,5290.694882199998,run_record,cpu,single_copy,,3716,measured: run record
+patchtst,MSFT,primary,21,0,50,3810.2234711485,run_record_ambiguous,cpu,no,"2 copies, 1632-5989 s",3016,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,MSFT,primary,21,50,50,1520.9324960000013,run_record,cpu,single_copy,,3066,measured: run record
+patchtst,MSFT,primary,21,100,50,1615.4011943989972,run_record,cpu,single_copy,,3116,measured: run record
+patchtst,MSFT,primary,21,150,50,6523.543731900001,run_record,cpu,single_copy,,3166,measured: run record
+patchtst,MSFT,primary,21,200,50,6703.610986200001,run_record,cpu,single_copy,,3216,measured: run record
+patchtst,MSFT,primary,21,250,50,6331.137097899999,run_record,cpu,single_copy,,3266,measured: run record
+patchtst,MSFT,primary,21,300,50,5641.145066999998,run_record,cpu,single_copy,,3316,measured: run record
+patchtst,MSFT,primary,21,350,50,5659.062343000005,run_record,cpu,single_copy,,3366,measured: run record
+patchtst,MSFT,primary,21,400,50,7501.517888099996,run_record,cpu,single_copy,,3416,measured: run record
+patchtst,MSFT,primary,21,450,50,7060.403519499996,run_record,cpu,single_copy,,3466,measured: run record
+patchtst,MSFT,primary,21,500,50,7372.652878299996,run_record,cpu,single_copy,,3516,measured: run record
+patchtst,MSFT,primary,21,550,50,6805.767951200003,run_record,cpu,single_copy,,3566,measured: run record
+patchtst,MSFT,primary,21,600,50,4636.977262300003,run_record,cpu,single_copy,,3616,measured: run record
+patchtst,MSFT,primary,21,650,50,4715.943585000001,run_record,cpu,single_copy,,3666,measured: run record
+patchtst,MSFT,primary,21,700,35,3388.296541899996,run_record,cpu,single_copy,,3716,measured: run record
+patchtst,AMZN,primary,21,0,50,3131.8644058229997,run_record,cpu,yes,,3016,measured: run record
+patchtst,AMZN,primary,21,50,50,5592.0446295540005,run_record,cpu,yes,,3066,measured: run record
+patchtst,AMZN,primary,21,100,50,5760.200588606001,run_record,cpu,yes,,3116,measured: run record
+patchtst,AMZN,primary,21,150,50,5417.754179933,run_record,cpu,yes,,3166,measured: run record
+patchtst,AMZN,primary,21,200,50,5587.496887471,run_record,cpu,yes,,3216,measured: run record
+patchtst,AMZN,primary,21,250,50,3948.384150446,run_record,cpu,yes,,3266,measured: run record
+patchtst,AMZN,primary,21,300,50,5829.032697611001,run_record,cpu,yes,,3316,measured: run record
+patchtst,AMZN,primary,21,350,50,4420.593877925,run_record,cpu,yes,,3366,measured: run record
+patchtst,AMZN,primary,21,400,50,4181.978316371999,run_record,cpu,yes,,3416,measured: run record
+patchtst,AMZN,primary,21,450,50,4069.134506573002,run_record,cpu,yes,,3466,measured: run record
+patchtst,AMZN,primary,21,500,50,4680.123336620003,run_record,cpu,yes,,3516,measured: run record
+patchtst,AMZN,primary,21,550,50,6367.509203310998,run_record,cpu,yes,,3566,measured: run record
+patchtst,AMZN,primary,21,600,50,7008.746080761999,run_record,cpu,yes,,3616,measured: run record
+patchtst,AMZN,primary,21,650,50,6544.887358085,run_record,cpu,yes,,3666,measured: run record
+patchtst,AMZN,primary,21,700,35,4385.827319965,run_record,cpu,yes,,3716,measured: run record
+patchtst,GOOGL,primary,21,0,50,2661.594488754,run_record,cpu,yes,,3016,measured: run record
+patchtst,GOOGL,primary,21,50,50,2419.906086465,run_record,cpu,yes,,3066,measured: run record
+patchtst,GOOGL,primary,21,100,50,2868.319034893,run_record,cpu,yes,,3116,measured: run record
+patchtst,GOOGL,primary,21,150,50,3082.052508579,run_record,cpu,yes,,3166,measured: run record
+patchtst,GOOGL,primary,21,200,50,3465.8866397169986,run_record,cpu,yes,,3216,measured: run record
+patchtst,GOOGL,primary,21,250,50,2887.518686498999,run_record,cpu,yes,,3266,measured: run record
+patchtst,GOOGL,primary,21,300,50,2722.018906439,run_record,cpu,yes,,3316,measured: run record
+patchtst,GOOGL,primary,21,350,50,2568.836301799998,run_record,cpu,yes,,3366,measured: run record
+patchtst,GOOGL,primary,21,400,50,3170.549343906998,run_record,cpu,yes,,3416,measured: run record
+patchtst,GOOGL,primary,21,450,50,3184.9121470069986,run_record,cpu,yes,,3466,measured: run record
+patchtst,GOOGL,primary,21,500,50,3231.8064853900014,run_record,cpu,yes,,3516,measured: run record
+patchtst,GOOGL,primary,21,550,50,3353.840158918,run_record,cpu,yes,,3566,measured: run record
+patchtst,GOOGL,primary,21,600,50,3061.345248385,run_record,cpu,yes,,3616,measured: run record
+patchtst,GOOGL,primary,21,650,50,3368.62827388,run_record,cpu,yes,,3666,measured: run record
+patchtst,GOOGL,primary,21,700,35,2464.19829083,run_record,cpu,yes,,3716,measured: run record
+patchtst,NVDA,primary,21,0,50,,missing,,,,3016,not recovered
+patchtst,NVDA,primary,21,50,50,,missing,,,,3066,not recovered
+patchtst,NVDA,primary,21,100,50,,missing,,,,3116,not recovered
+patchtst,NVDA,primary,21,150,50,4058.803826311003,run_record,cpu,yes,,3166,measured: run record
+patchtst,NVDA,primary,21,200,50,4578.6177089230005,run_record,cpu,yes,,3216,measured: run record
+patchtst,NVDA,primary,21,250,50,2881.723826185,run_record,cpu,yes,,3266,measured: run record
+patchtst,NVDA,primary,21,300,50,2881.8869833619974,run_record,cpu,yes,,3316,measured: run record
+patchtst,NVDA,primary,21,350,50,2774.3545141370014,run_record,cpu,yes,,3366,measured: run record
+patchtst,NVDA,primary,21,400,50,2796.442391497,run_record,cpu,yes,,3416,measured: run record
+patchtst,NVDA,primary,21,450,50,2973.4688666990005,run_record,cpu,yes,,3466,measured: run record
+patchtst,NVDA,primary,21,500,50,3079.828554865,run_record,cpu,yes,,3516,measured: run record
+patchtst,NVDA,primary,21,550,50,2553.9918425570004,run_record,cpu,yes,,3566,measured: run record
+patchtst,NVDA,primary,21,600,50,2359.9457600330006,run_record,cpu,yes,,3616,measured: run record
+patchtst,NVDA,primary,21,650,50,2912.582035668,run_record,cpu,yes,,3666,measured: run record
+patchtst,NVDA,primary,21,700,35,1911.152521427,run_record,cpu,yes,,3716,measured: run record
+patchtst,META,primary,21,0,50,,missing,,,,2739,not recovered
+patchtst,META,primary,21,50,50,,missing,,,,2789,not recovered
+patchtst,META,primary,21,100,50,,missing,,,,2839,not recovered
+patchtst,META,primary,21,150,50,2943.9325501000003,run_record,cpu,yes,2 copies,2889,measured: run record
+patchtst,META,primary,21,200,50,3152.150252631,run_record,cpu,yes,2 copies,2939,measured: run record
+patchtst,META,primary,21,250,50,2524.889463398,run_record,cpu,yes,2 copies,2989,measured: run record
+patchtst,META,primary,21,300,50,3316.463807628,run_record,cpu,yes,2 copies,3039,measured: run record
+patchtst,META,primary,21,350,50,3837.861939029999,run_record,cpu,yes,,3089,measured: run record
+patchtst,META,primary,21,400,50,3167.1158985539987,run_record,cpu,yes,,3139,measured: run record
+patchtst,META,primary,21,450,50,4146.413921539002,run_record,cpu,yes,,3189,measured: run record
+patchtst,META,primary,21,500,50,3641.2391364290015,run_record,cpu,yes,,3239,measured: run record
+patchtst,META,primary,21,550,50,5506.639069336998,run_record,cpu,yes,,3289,measured: run record
+patchtst,META,primary,21,600,50,5596.091077639001,run_record,cpu,yes,,3339,measured: run record
+patchtst,META,primary,21,650,15,1395.8919330200006,run_record,cpu,yes,,3389,measured: run record
+patchtst,JPM,primary,21,0,50,1759.095206154001,run_record,cpu,yes,,3016,measured: run record
+patchtst,JPM,primary,21,50,50,1833.6946859559976,run_record,cpu,yes,,3066,measured: run record
+patchtst,JPM,primary,21,100,50,1961.471448463999,run_record,cpu,yes,,3116,measured: run record
+patchtst,JPM,primary,21,150,50,1835.802864950001,run_record,cpu,yes,,3166,measured: run record
+patchtst,JPM,primary,21,200,50,1743.2412122780006,run_record,cpu,yes,,3216,measured: run record
+patchtst,JPM,primary,21,250,50,1896.698815107,run_record,cpu,yes,,3266,measured: run record
+patchtst,JPM,primary,21,300,50,1858.804923501002,run_record,cpu,yes,,3316,measured: run record
+patchtst,JPM,primary,21,350,50,2013.5139334,run_record,cpu,yes,,3366,measured: run record
+patchtst,JPM,primary,21,400,50,2092.291424062,run_record,cpu,yes,,3416,measured: run record
+patchtst,JPM,primary,21,450,50,1832.5803149499989,run_record,cpu,yes,,3466,measured: run record
+patchtst,JPM,primary,21,500,50,1979.9072808790008,run_record,cpu,yes,,3516,measured: run record
+patchtst,JPM,primary,21,550,50,1954.2731850810003,run_record,cpu,yes,,3566,measured: run record
+patchtst,JPM,primary,21,600,50,2196.2439178120003,run_record,cpu,yes,,3616,measured: run record
+patchtst,JPM,primary,21,650,50,2024.300926961,run_record,cpu,yes,,3666,measured: run record
+patchtst,JPM,primary,21,700,35,1590.101550266,run_record,cpu,yes,,3716,measured: run record
+patchtst,XOM,primary,21,0,50,4321.783362518,run_record,cpu,yes,2 copies,3016,measured: run record
+patchtst,XOM,primary,21,50,50,4753.686156857001,run_record,cpu,yes,2 copies,3066,measured: run record
+patchtst,XOM,primary,21,100,50,5089.511257481,run_record,cpu,yes,2 copies,3116,measured: run record
+patchtst,XOM,primary,21,150,50,2812.513866595,run_record,cpu,yes,2 copies,3166,measured: run record
+patchtst,XOM,primary,21,200,50,3208.731435579999,run_record,cpu,yes,2 copies,3216,measured: run record
+patchtst,XOM,primary,21,250,50,4184.9929800300015,run_record,cpu,yes,,3266,measured: run record
+patchtst,XOM,primary,21,300,50,4078.600715884004,run_record,cpu,yes,,3316,measured: run record
+patchtst,XOM,primary,21,350,50,4152.105677023999,run_record,cpu,yes,,3366,measured: run record
+patchtst,XOM,primary,21,400,50,4467.362450727003,run_record,cpu,yes,,3416,measured: run record
+patchtst,XOM,primary,21,450,50,3820.468297739,run_record,cpu,yes,,3466,measured: run record
+patchtst,XOM,primary,21,500,50,5046.182362307998,run_record,cpu,yes,,3516,measured: run record
+patchtst,XOM,primary,21,550,50,4691.226704698,run_record,cpu,yes,,3566,measured: run record
+patchtst,XOM,primary,21,600,50,3419.017582898,run_record,cpu,yes,,3616,measured: run record
+patchtst,XOM,primary,21,650,50,4049.188674313,run_record,cpu,yes,,3666,measured: run record
+patchtst,XOM,primary,21,700,35,2201.0513843040003,run_record,cpu,yes,,3716,measured: run record
+patchtst,WMT,primary,21,0,50,2783.701201885001,run_record,cpu,yes,2 copies,3016,measured: run record
+patchtst,WMT,primary,21,50,50,2887.766810341,run_record,cpu,yes,2 copies,3066,measured: run record
+patchtst,WMT,primary,21,100,50,2867.4059274720003,run_record,cpu,yes,,3116,measured: run record
+patchtst,WMT,primary,21,150,50,1356.277763205002,run_record,cpu,yes,2 copies,3166,measured: run record
+patchtst,WMT,primary,21,200,50,4205.251170943,run_record,cpu,yes,,3216,measured: run record
+patchtst,WMT,primary,21,250,50,3483.1952215089987,run_record,cpu,yes,,3266,measured: run record
+patchtst,WMT,primary,21,300,50,3280.579784979,run_record,cpu,yes,,3316,measured: run record
+patchtst,WMT,primary,21,350,50,4212.048586817,run_record,cpu,yes,,3366,measured: run record
+patchtst,WMT,primary,21,400,50,3805.1262554549976,run_record,cpu,yes,,3416,measured: run record
+patchtst,WMT,primary,21,450,50,3981.260100257001,run_record,cpu,yes,,3466,measured: run record
+patchtst,WMT,primary,21,500,50,3847.070232857999,run_record,cpu,yes,,3516,measured: run record
+patchtst,WMT,primary,21,550,50,4377.176018053,run_record,cpu,yes,,3566,measured: run record
+patchtst,WMT,primary,21,600,50,4439.620906602,run_record,cpu,yes,,3616,measured: run record
+patchtst,WMT,primary,21,650,50,4261.3304427660005,run_record,cpu,yes,,3666,measured: run record
+patchtst,WMT,primary,21,700,35,2864.658303478,run_record,cpu,yes,,3716,measured: run record
+patchtst,KO,primary,21,0,50,2100.970484370995,run_record,cpu,yes,,3016,measured: run record
+patchtst,KO,primary,21,50,50,1896.761838224,run_record,cpu,yes,,3066,measured: run record
+patchtst,KO,primary,21,100,50,1747.2032170040002,run_record,cpu,yes,,3116,measured: run record
+patchtst,KO,primary,21,150,50,1710.5898212909997,run_record,cpu,yes,,3166,measured: run record
+patchtst,KO,primary,21,200,50,1969.0054769650012,run_record,cpu,yes,,3216,measured: run record
+patchtst,KO,primary,21,250,50,1822.404309081001,run_record,cpu,yes,,3266,measured: run record
+patchtst,KO,primary,21,300,50,2075.854327869998,run_record,cpu,yes,,3316,measured: run record
+patchtst,KO,primary,21,350,50,2423.2200859580007,run_record,cpu,yes,,3366,measured: run record
+patchtst,KO,primary,21,400,50,2520.7694224689985,run_record,cpu,yes,,3416,measured: run record
+patchtst,KO,primary,21,450,50,2229.3039900019994,run_record,cpu,yes,,3466,measured: run record
+patchtst,KO,primary,21,500,50,2455.2804176790014,run_record,cpu,yes,,3516,measured: run record
+patchtst,KO,primary,21,550,50,2752.351612679,run_record,cpu,yes,,3566,measured: run record
+patchtst,KO,primary,21,600,50,3007.596852901,run_record,cpu,yes,,3616,measured: run record
+patchtst,KO,primary,21,650,50,2772.242236725,run_record,cpu,yes,,3666,measured: run record
+patchtst,KO,primary,21,700,35,2021.536291163,run_record,cpu,yes,,3716,measured: run record
+patchtst,AAPL,secondary,1,0,50,2009.193674535,run_record,cpu,yes,,1760,measured: run record
+patchtst,AAPL,secondary,1,50,50,1926.443032041,run_record,cpu,yes,,1810,measured: run record
+patchtst,AAPL,secondary,1,100,50,1804.7043958060003,run_record,cpu,yes,,1860,measured: run record
+patchtst,AAPL,secondary,1,150,50,2078.932968276,run_record,cpu,yes,,1910,measured: run record
+patchtst,AAPL,secondary,1,200,50,2255.0981039550006,run_record,cpu,yes,,1960,measured: run record
+patchtst,AAPL,secondary,1,250,50,1843.160546037001,run_record,cpu,yes,,2010,measured: run record
+patchtst,AAPL,secondary,1,300,50,2040.387551767999,run_record,cpu,yes,,2060,measured: run record
+patchtst,AAPL,secondary,1,350,50,1562.6343774399993,run_record,cpu,yes,,2110,measured: run record
+patchtst,AAPL,secondary,1,400,50,1973.010390849,run_record,cpu,yes,,2160,measured: run record
+patchtst,AAPL,secondary,1,450,50,2136.831322902999,run_record,cpu,yes,,2210,measured: run record
+patchtst,AAPL,secondary,1,500,50,2224.898294203,run_record,cpu,yes,,2260,measured: run record
+patchtst,AAPL,secondary,1,550,50,1378.267445556,run_record,cpu,yes,,2310,measured: run record
+patchtst,AAPL,secondary,1,600,50,1345.0056394220005,run_record,cpu,yes,,2360,measured: run record
+patchtst,AAPL,secondary,1,650,50,1489.458009134,run_record,cpu,yes,,2410,measured: run record
+patchtst,AAPL,secondary,1,700,50,1634.74068385,run_record,cpu,yes,,2460,measured: run record
+patchtst,AAPL,secondary,1,750,6,132.56888213949998,run_record_ambiguous,cpu,no,"2 copies, 77-188 s",2510,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,MSFT,secondary,1,0,50,1827.558323533,run_record,cuda,yes,,1760,measured: run record
+patchtst,MSFT,secondary,1,50,50,1458.7264243130005,run_record,cuda,yes,,1810,measured: run record
+patchtst,MSFT,secondary,1,100,50,1396.4635295090002,run_record,cuda,yes,,1860,measured: run record
+patchtst,MSFT,secondary,1,150,50,1612.7746460979995,run_record,cuda,yes,,1910,measured: run record
+patchtst,MSFT,secondary,1,200,50,1525.4387540700009,run_record,cuda,yes,,1960,measured: run record
+patchtst,MSFT,secondary,1,250,50,2026.8435485540003,run_record,cuda,yes,,2010,measured: run record
+patchtst,MSFT,secondary,1,300,50,2044.559999035,run_record,cuda,yes,,2060,measured: run record
+patchtst,MSFT,secondary,1,350,50,2038.9098526800003,run_record,cuda,yes,,2110,measured: run record
+patchtst,MSFT,secondary,1,400,50,2198.3638126630003,run_record,cuda,yes,,2160,measured: run record
+patchtst,MSFT,secondary,1,450,50,1432.0871217780004,run_record,cuda,yes,,2210,measured: run record
+patchtst,MSFT,secondary,1,500,50,1575.150240264,run_record,cuda,yes,,2260,measured: run record
+patchtst,MSFT,secondary,1,550,50,1471.3371626359994,run_record,cuda,yes,,2310,measured: run record
+patchtst,MSFT,secondary,1,600,50,1348.485414918,run_record,cuda,yes,,2360,measured: run record
+patchtst,MSFT,secondary,1,650,50,919.5570064189995,run_record,cuda,yes,,2410,measured: run record
+patchtst,MSFT,secondary,1,700,50,872.8582542949989,run_record,cuda,yes,,2460,measured: run record
+patchtst,MSFT,secondary,1,750,6,174.35124897400055,run_record,cuda,yes,,2510,measured: run record
+patchtst,AMZN,secondary,1,0,50,4422.218840345,run_record,cpu,yes,,1760,measured: run record
+patchtst,AMZN,secondary,1,50,50,4409.876997911,run_record,cpu,yes,,1810,measured: run record
+patchtst,AMZN,secondary,1,100,50,4099.719379536,run_record,cpu,yes,,1860,measured: run record
+patchtst,AMZN,secondary,1,150,50,3962.377538016999,run_record,cpu,yes,,1910,measured: run record
+patchtst,AMZN,secondary,1,200,50,4041.783557655999,run_record,cpu,yes,,1960,measured: run record
+patchtst,AMZN,secondary,1,250,50,4485.916034884001,run_record,cpu,yes,,2010,measured: run record
+patchtst,AMZN,secondary,1,300,50,4559.070360127,run_record,cpu,yes,,2060,measured: run record
+patchtst,AMZN,secondary,1,350,50,4779.547770186,run_record,cpu,yes,,2110,measured: run record
+patchtst,AMZN,secondary,1,400,50,4780.956430416998,run_record,cpu,yes,,2160,measured: run record
+patchtst,AMZN,secondary,1,450,50,11923.0351284,run_record,cpu,single_copy,,2210,measured: run record
+patchtst,AMZN,secondary,1,500,50,10313.200753200004,run_record,cpu,single_copy,,2260,measured: run record
+patchtst,AMZN,secondary,1,550,50,7883.700422199996,run_record,cpu,single_copy,,2310,measured: run record
+patchtst,AMZN,secondary,1,600,50,7802.8412751,run_record,cpu,single_copy,,2360,measured: run record
+patchtst,AMZN,secondary,1,650,50,8348.875131399996,run_record,cpu,single_copy,,2410,measured: run record
+patchtst,AMZN,secondary,1,700,50,9915.950544699996,run_record,cpu,single_copy,,2460,measured: run record
+patchtst,AMZN,secondary,1,750,6,1563.3738844000036,run_record,cpu,single_copy,,2510,measured: run record
+patchtst,GOOGL,secondary,1,0,50,3716.0272458624977,run_record_ambiguous,cpu/cuda,no,"2 copies, 1905-5527 s",1760,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,50,50,3437.1628603095005,run_record_ambiguous,cpu/cuda,no,"2 copies, 1776-5099 s",1810,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,100,50,3409.1132220610025,run_record_ambiguous,cpu/cuda,no,"2 copies, 1813-5005 s",1860,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,150,50,3903.921315505502,run_record_ambiguous,cpu/cuda,no,"2 copies, 2126-5682 s",1910,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,200,50,4062.130351420501,run_record_ambiguous,cpu/cuda,no,"2 copies, 2073-6051 s",1960,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,250,50,4417.710452151503,run_record_ambiguous,cpu/cuda,no,"2 copies, 2383-6452 s",2010,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,300,50,4524.428472617001,run_record_ambiguous,cpu/cuda,no,"2 copies, 2411-6638 s",2060,"measured: duplicate-run record, kept copy not identified (median)"
+patchtst,GOOGL,secondary,1,350,50,2507.5739885560038,run_record,cuda,single_copy,,2110,measured: run record
+patchtst,GOOGL,secondary,1,400,50,2606.6451653699987,run_record,cuda,single_copy,,2160,measured: run record
+patchtst,GOOGL,secondary,1,450,50,2777.0,worker_log,cuda,single_copy,,2210,measured: worker log summary line
+patchtst,GOOGL,secondary,1,500,50,2842.0,worker_log,cuda,single_copy,,2260,measured: worker log summary line
+patchtst,GOOGL,secondary,1,550,50,1415.0,worker_log,cuda,single_copy,,2310,measured: worker log summary line
+patchtst,GOOGL,secondary,1,600,50,1229.0,worker_log,cuda,single_copy,,2360,measured: worker log summary line
+patchtst,GOOGL,secondary,1,650,50,1247.0,worker_log,cuda,single_copy,,2410,measured: worker log summary line
+patchtst,GOOGL,secondary,1,700,50,1374.0,worker_log,cuda,single_copy,,2460,measured: worker log summary line
+patchtst,GOOGL,secondary,1,750,6,171.0,worker_log,cuda,single_copy,,2510,measured: worker log summary line
+patchtst,NVDA,secondary,1,0,50,2255.60937598,run_record,cuda,single_copy,,1760,measured: run record
+patchtst,NVDA,secondary,1,50,50,2130.4071648290005,run_record,cuda,single_copy,,1810,measured: run record
+patchtst,NVDA,secondary,1,100,50,1904.5128866740008,run_record,cuda,single_copy,,1860,measured: run record
+patchtst,NVDA,secondary,1,150,50,2024.889173190999,run_record,cuda,single_copy,,1910,measured: run record
+patchtst,NVDA,secondary,1,200,50,2082.306582857,run_record,cuda,single_copy,,1960,measured: run record
+patchtst,NVDA,secondary,1,250,50,2395.608947941,run_record,cuda,single_copy,,2010,measured: run record
+patchtst,NVDA,secondary,1,300,50,2419.460204920999,run_record,cuda,single_copy,,2060,measured: run record
+patchtst,NVDA,secondary,1,350,50,2411.7378587209987,run_record,cuda,single_copy,,2110,measured: run record
+patchtst,NVDA,secondary,1,400,50,2485.6117479239983,run_record,cuda,single_copy,,2160,measured: run record
+patchtst,NVDA,secondary,1,450,50,2625.2604287299982,run_record,cuda,single_copy,,2210,measured: run record
+patchtst,NVDA,secondary,1,500,50,1833.5948644640007,run_record,cuda,single_copy,,2260,measured: run record
+patchtst,NVDA,secondary,1,550,50,1371.945263892001,run_record,cuda,single_copy,,2310,measured: run record
+patchtst,NVDA,secondary,1,600,50,1325.9163964990005,run_record,cuda,single_copy,,2360,measured: run record
+patchtst,NVDA,secondary,1,650,50,1270.369267108999,run_record,cuda,single_copy,,2410,measured: run record
+patchtst,NVDA,secondary,1,700,50,1282.3357991319972,run_record,cuda,single_copy,,2460,measured: run record
+patchtst,NVDA,secondary,1,750,6,147.751624231998,run_record,cuda,single_copy,,2510,measured: run record
+patchtst,META,secondary,1,0,50,1747.071225628,run_record,cuda,single_copy,,1413,measured: run record
+patchtst,META,secondary,1,50,50,1540.6518172990004,run_record,cuda,single_copy,,1463,measured: run record
+patchtst,META,secondary,1,100,50,1569.852176469,run_record,cuda,single_copy,,1513,measured: run record
+patchtst,META,secondary,1,150,50,1454.1181690269996,run_record,cuda,single_copy,,1563,measured: run record
+patchtst,META,secondary,1,200,50,1405.3054515479998,run_record,cuda,single_copy,,1613,measured: run record
+patchtst,META,secondary,1,250,50,1410.6194218319995,run_record,cuda,single_copy,,1663,measured: run record
+patchtst,META,secondary,1,300,50,1388.776981592,run_record,cuda,single_copy,,1713,measured: run record
+patchtst,META,secondary,1,350,50,1644.8333024129988,run_record,cuda,single_copy,,1763,measured: run record
+patchtst,META,secondary,1,400,50,1609.7883476550014,run_record,cuda,single_copy,,1813,measured: run record
+patchtst,META,secondary,1,450,50,1687.725016501001,run_record,cuda,single_copy,,1863,measured: run record
+patchtst,META,secondary,1,500,50,1764.3767409720003,run_record,cuda,single_copy,,1913,measured: run record
+patchtst,META,secondary,1,550,50,1170.5009543119995,run_record,cuda,single_copy,,1963,measured: run record
+patchtst,META,secondary,1,600,50,1207.4941907089997,run_record,cuda,single_copy,,2013,measured: run record
+patchtst,META,secondary,1,650,50,1341.681096051001,run_record,cuda,single_copy,,2063,measured: run record
+patchtst,META,secondary,1,700,50,1319.2147259919984,run_record,cuda,single_copy,,2113,measured: run record
+patchtst,META,secondary,1,750,6,142.92712475900044,run_record,cuda,single_copy,,2163,measured: run record
+patchtst,JPM,secondary,1,0,50,2057.2646871089964,run_record,cuda,single_copy,,1760,measured: run record
+patchtst,JPM,secondary,1,50,50,1786.4598640619952,run_record,cuda,single_copy,,1810,measured: run record
+patchtst,JPM,secondary,1,100,50,1890.959664367998,run_record,cuda,single_copy,,1860,measured: run record
+patchtst,JPM,secondary,1,150,50,1886.134115866,run_record,cuda,single_copy,,1910,measured: run record
+patchtst,JPM,secondary,1,200,50,2374.566661038996,run_record,cuda,single_copy,,1960,measured: run record
+patchtst,JPM,secondary,1,250,50,2443.2336885500044,run_record,cuda,single_copy,,2010,measured: run record
+patchtst,JPM,secondary,1,300,50,2468.7074603099973,run_record,cuda,single_copy,,2060,measured: run record
+patchtst,JPM,secondary,1,350,50,2502.7636804380018,run_record,cuda,single_copy,,2110,measured: run record
+patchtst,JPM,secondary,1,400,50,2366.3520529099987,run_record,cuda,single_copy,,2160,measured: run record
+patchtst,JPM,secondary,1,450,50,2206.0,worker_log,cuda,single_copy,,2210,measured: worker log summary line
+patchtst,JPM,secondary,1,500,50,2212.0,worker_log,cuda,single_copy,,2260,measured: worker log summary line
+patchtst,JPM,secondary,1,550,50,1745.0,worker_log,cuda,single_copy,,2310,measured: worker log summary line
+patchtst,JPM,secondary,1,600,50,2015.0,worker_log,cuda,single_copy,,2360,measured: worker log summary line
+patchtst,JPM,secondary,1,650,50,2050.0,worker_log,cuda,single_copy,,2410,measured: worker log summary line
+patchtst,JPM,secondary,1,700,50,2119.0,worker_log,cuda,single_copy,,2460,measured: worker log summary line
+patchtst,JPM,secondary,1,750,6,248.0,worker_log,cuda,single_copy,,2510,measured: worker log summary line
+patchtst,XOM,secondary,1,0,50,2125.0,worker_log,cuda,single_copy,,1760,measured: worker log summary line
+patchtst,XOM,secondary,1,50,50,2195.0,worker_log,cuda,single_copy,,1810,measured: worker log summary line
+patchtst,XOM,secondary,1,100,50,2232.0,worker_log,cuda,single_copy,,1860,measured: worker log summary line
+patchtst,XOM,secondary,1,150,50,,missing,,,,1910,not recovered
+patchtst,XOM,secondary,1,200,50,,missing,,,,1960,not recovered
+patchtst,XOM,secondary,1,250,50,,missing,,,,2010,not recovered
+patchtst,XOM,secondary,1,300,50,,missing,,,,2060,not recovered
+patchtst,XOM,secondary,1,350,50,,missing,,,,2110,not recovered
+patchtst,XOM,secondary,1,400,50,,missing,,,,2160,not recovered
+patchtst,XOM,secondary,1,450,50,,missing,,,,2210,not recovered
+patchtst,XOM,secondary,1,500,50,,missing,,,,2260,not recovered
+patchtst,XOM,secondary,1,550,50,,missing,,,,2310,not recovered
+patchtst,XOM,secondary,1,600,50,,missing,,,,2360,not recovered
+patchtst,XOM,secondary,1,650,50,,missing,,,,2410,not recovered
+patchtst,XOM,secondary,1,700,50,,missing,,,,2460,not recovered
+patchtst,XOM,secondary,1,750,6,,missing,,,,2510,not recovered
+patchtst,WMT,secondary,1,0,50,,missing,,,,1760,not recovered
+patchtst,WMT,secondary,1,50,50,,missing,,,,1810,not recovered
+patchtst,WMT,secondary,1,100,50,,missing,,,,1860,not recovered
+patchtst,WMT,secondary,1,150,50,,missing,,,,1910,not recovered
+patchtst,WMT,secondary,1,200,50,,missing,,,,1960,not recovered
+patchtst,WMT,secondary,1,250,50,,missing,,,,2010,not recovered
+patchtst,WMT,secondary,1,300,50,,missing,,,,2060,not recovered
+patchtst,WMT,secondary,1,350,50,,missing,,,,2110,not recovered
+patchtst,WMT,secondary,1,400,50,,missing,,,,2160,not recovered
+patchtst,WMT,secondary,1,450,50,,missing,,,,2210,not recovered
+patchtst,WMT,secondary,1,500,50,,missing,,,,2260,not recovered
+patchtst,WMT,secondary,1,550,50,,missing,,,,2310,not recovered
+patchtst,WMT,secondary,1,600,50,3591.0641683339963,run_record,cpu,yes,,2360,measured: run record
+patchtst,WMT,secondary,1,650,50,2979.605782213999,run_record,cpu,yes,,2410,measured: run record
+patchtst,WMT,secondary,1,700,50,3531.919097748003,run_record,cpu,yes,,2460,measured: run record
+patchtst,WMT,secondary,1,750,6,246.48902125600216,run_record,cpu,yes,,2510,measured: run record
+patchtst,KO,secondary,1,0,50,1638.0,worker_log,cuda,single_copy,,1760,measured: worker log summary line
+patchtst,KO,secondary,1,50,50,4280.593866026997,run_record,cpu,yes,,1810,measured: run record
+patchtst,KO,secondary,1,100,50,3475.4585575000383,run_record,cpu,yes,,1860,measured: run record
+patchtst,KO,secondary,1,150,50,3158.3173451539988,run_record,cpu,yes,2 copies,1910,measured: run record
+patchtst,KO,secondary,1,200,50,3718.068624999956,run_record,cpu,yes,,1960,measured: run record
+patchtst,KO,secondary,1,250,50,3875.6627190000154,run_record,cpu,yes,,2010,measured: run record
+patchtst,KO,secondary,1,300,50,6013.525676803001,run_record,cpu,yes,2 copies,2060,measured: run record
+patchtst,KO,secondary,1,350,50,7086.184676341996,run_record,cpu,yes,2 copies,2110,measured: run record
+patchtst,KO,secondary,1,400,50,4344.111641097003,run_record,cpu,yes,2 copies,2160,measured: run record
+patchtst,KO,secondary,1,450,50,6958.391072434002,run_record,cpu,yes,,2210,measured: run record
+patchtst,KO,secondary,1,500,50,6080.549323124,run_record,cpu,yes,,2260,measured: run record
+patchtst,KO,secondary,1,550,50,6731.061588409,run_record,cpu,yes,,2310,measured: run record
+patchtst,KO,secondary,1,600,50,6171.347543684002,run_record,cpu,yes,,2360,measured: run record
+patchtst,KO,secondary,1,650,50,6805.411156752,run_record,cpu,yes,,2410,measured: run record
+patchtst,KO,secondary,1,700,50,6162.779430468,run_record,cpu,yes,,2460,measured: run record
+patchtst,KO,secondary,1,750,6,785.5841847449999,run_record,cpu,yes,,2510,measured: run record

@@ -1,0 +1,20 @@
+{
+  "order": "(0, 1, 1)",
+  "p": 0,
+  "d": 1,
+  "q": 1,
+  "with_intercept": true,
+  "aic_train": -16213.486181300794,
+  "n_train": 3017,
+  "initial_fit_warnings": 14,
+  "initial_fit_time_s": 12.068003902999862,
+  "walk_forward_time_s": 450.58747083900016,
+  "n_updates": 755,
+  "mean_update_time_s": 0.5904048790119323,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000824, -0.109093, 0.000259]",
+  "ticker": "MSFT",
+  "test_window": "primary",
+  "latency_1000_s": 5.703767472000436
+}

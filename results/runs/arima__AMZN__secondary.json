@@ -1,0 +1,20 @@
+{
+  "order": "(0, 1, 0)",
+  "p": 0,
+  "d": 1,
+  "q": 0,
+  "with_intercept": true,
+  "aic_train": -8879.201691490965,
+  "n_train": 1761,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 2.2152465850003864,
+  "walk_forward_time_s": 199.86920620899946,
+  "n_updates": 756,
+  "mean_update_time_s": 0.2581280490754103,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.001143, 0.000394]",
+  "ticker": "AMZN",
+  "test_window": "secondary",
+  "latency_1000_s": 4.04503189099978
+}

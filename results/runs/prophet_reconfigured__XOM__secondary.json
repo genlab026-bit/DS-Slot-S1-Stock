@@ -1,0 +1,11 @@
+{
+  "config": "reconfigured",
+  "n_refits": 152,
+  "initial_fit_time_s": 1.3268844560006983,
+  "mean_refit_time_s": 1.8712088428093419,
+  "walk_forward_time_s": 292.48271102000035,
+  "n_changepoints": 25,
+  "ticker": "XOM",
+  "test_window": "secondary",
+  "daily_component_spread": 0.0
+}

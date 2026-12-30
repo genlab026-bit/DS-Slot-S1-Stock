@@ -1,0 +1,8 @@
+{
+  "params": {
+    "window": 30,
+    "patch_length": 4
+  },
+  "search_time_s": 98.76456415599932,
+  "n_candidates": 3
+}

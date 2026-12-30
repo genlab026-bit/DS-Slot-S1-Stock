@@ -1,0 +1,11 @@
+{
+  "config": "reconfigured",
+  "n_refits": 151,
+  "initial_fit_time_s": 15.600624414999857,
+  "mean_refit_time_s": 3.1840066443576083,
+  "walk_forward_time_s": 489.2104056600001,
+  "n_changepoints": 25,
+  "ticker": "GOOGL",
+  "test_window": "primary",
+  "daily_component_spread": 0.0
+}

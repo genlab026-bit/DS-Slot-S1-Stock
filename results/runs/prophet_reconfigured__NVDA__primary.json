@@ -1,0 +1,11 @@
+{
+  "config": "reconfigured",
+  "n_refits": 151,
+  "initial_fit_time_s": 3.951047837000033,
+  "mean_refit_time_s": 3.156428608860911,
+  "walk_forward_time_s": 484.7289274200002,
+  "n_changepoints": 25,
+  "ticker": "NVDA",
+  "test_window": "primary",
+  "daily_component_spread": 0.0
+}

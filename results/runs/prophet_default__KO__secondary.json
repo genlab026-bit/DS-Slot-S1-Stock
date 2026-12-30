@@ -1,0 +1,11 @@
+{
+  "config": "default",
+  "n_refits": 152,
+  "initial_fit_time_s": 0.7452074549998997,
+  "mean_refit_time_s": 0.9896779592170931,
+  "walk_forward_time_s": 157.45188577099998,
+  "n_changepoints": 25,
+  "ticker": "KO",
+  "test_window": "secondary",
+  "daily_component_spread": 0.0
+}

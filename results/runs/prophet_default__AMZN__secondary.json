@@ -1,0 +1,11 @@
+{
+  "config": "default",
+  "n_refits": 152,
+  "initial_fit_time_s": 1.361549346999709,
+  "mean_refit_time_s": 1.3392147060394624,
+  "walk_forward_time_s": 210.46556072600015,
+  "n_changepoints": 25,
+  "ticker": "AMZN",
+  "test_window": "secondary",
+  "daily_component_spread": 3.469446951953614e-18
+}

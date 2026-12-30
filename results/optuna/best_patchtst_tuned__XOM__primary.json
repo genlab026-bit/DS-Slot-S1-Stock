@@ -1,0 +1,1 @@
+{"params": {"window": 60, "learning_rate": 0.001, "d_model": 32, "dropout": 0.2, "patch_length": 8}, "best_val_mse": 1.7754560708999634, "n_trials": 25}

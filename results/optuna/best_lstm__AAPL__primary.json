@@ -1,0 +1,12 @@
+{
+  "params": {
+    "hidden_units": 32,
+    "num_layers": 3,
+    "window": 60,
+    "learning_rate": 0.0003,
+    "dropout": 0.2
+  },
+  "best_val_mse": 1.394023060798645,
+  "search_time_s": 292.917546572,
+  "n_trials": 25
+}

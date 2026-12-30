@@ -1,0 +1,124 @@
+tickers:
+- AAPL
+- MSFT
+- AMZN
+- GOOGL
+- NVDA
+- META
+- JPM
+- XOM
+- WMT
+- KO
+seed: 42
+arima:
+  start_p: 0
+  start_q: 0
+  max_p: 5
+  max_q: 5
+  max_d: 2
+  test: kpss
+  information_criterion: aic
+  stepwise: true
+  seasonal: false
+  update_maxiter: 10
+lstm_space:
+  hidden_units:
+  - 32
+  - 64
+  - 128
+  - 256
+  num_layers:
+  - 1
+  - 2
+  - 3
+  window:
+  - 30
+  - 60
+  - 90
+  - 120
+  learning_rate:
+  - 0.0001
+  - 0.0003
+  - 0.001
+  - 0.003
+  dropout:
+  - 0.0
+  - 0.2
+  - 0.4
+  n_trials: 25
+train:
+  batch_size: 64
+  max_epochs: 100
+  patience: 10
+  val_frac: 0.1
+  grad_clip: 1.0
+  retrain_every: 63
+patchtst:
+  max_window: 60
+  patch_lengths:
+  - 4
+  - 8
+  - 16
+  num_layers: 3
+  num_heads: 8
+  ffn_dim: 128
+  d_model: 64
+  dropout: 0.2
+  head_dropout: 0.0
+  learning_rate: 0.0001
+  norm_type: batchnorm
+  scaling: std
+prophet:
+  default:
+    name: default
+    growth: linear
+    daily_seasonality: true
+    weekly_seasonality: false
+    yearly_seasonality: false
+    changepoint_prior_scale: 0.05
+    seasonality_prior_scale: 10.0
+    n_changepoints: 25
+    interval_width: 0.8
+    refit_every: 5
+  reconfigured:
+    name: reconfigured
+    growth: linear
+    daily_seasonality: true
+    weekly_seasonality: false
+    yearly_seasonality: true
+    changepoint_prior_scale: 0.5
+    seasonality_prior_scale: 10.0
+    n_changepoints: 25
+    interval_width: 0.8
+    refit_every: 5
+constants:
+  VIX: ^VIX
+  START_DATE: '2011-01-01'
+  END_DATE_EXCLUSIVE: '2026-01-01'
+  MIN_YEARS: 10.0
+  MIN_OBS: 2400
+  MAX_GAP_CALENDAR_DAYS: 10
+  TRAIN_FRAC: 0.8
+  SECONDARY_TRAIN_END: '2017-12-31'
+  SECONDARY_TEST_START: '2018-01-01'
+  SECONDARY_TEST_END: '2020-12-31'
+  WINDOWS:
+  - primary
+  - secondary
+  HORIZONS:
+  - 1
+  - 5
+  - 21
+  VOL_WINDOW: 21
+  LATENCY_N: 1000
+  COST_BPS_ONE_WAY: 5.0
+  COST_SCENARIOS_ROUND_TRIP_BPS:
+  - 0
+  - 2
+  - 10
+  - 25
+  BORROW_BPS_PER_YEAR: 50.0
+  TRADING_DAYS: 252
+  CADENCE_TICKERS:
+  - AAPL
+  - MSFT

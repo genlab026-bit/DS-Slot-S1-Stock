@@ -1,0 +1,20 @@
+{
+  "order": "(0, 1, 1)",
+  "p": 0,
+  "d": 1,
+  "q": 1,
+  "with_intercept": true,
+  "aic_train": -11575.085997816197,
+  "n_train": 1761,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 4.358182469000894,
+  "walk_forward_time_s": 364.7481436899998,
+  "n_updates": 756,
+  "mean_update_time_s": 0.47630348190606375,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000327, -0.043241, 0.000126]",
+  "ticker": "KO",
+  "test_window": "secondary",
+  "latency_1000_s": 5.624035225000625
+}

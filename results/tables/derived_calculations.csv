@@ -1,0 +1,19 @@
+quantity,value,description,source
+every_origin_series_replacing_every_63,80,Section 4.7 rule: every-origin series used in Tables 4-9 and S7,analysis_notes.json
+n_eligible_tickers,10,tickers passing all criteria,dataset_stats.csv
+obs_min,3425,min observations,dataset_stats.csv
+obs_max,3772,max observations,dataset_stats.csv
+primary_test_start_min,2022-12-28,,dataset_stats.csv
+primary_test_start_max,2023-04-11,,dataset_stats.csv
+primary_ntest_min,685,,dataset_stats.csv
+primary_ntest_max,755,,dataset_stats.csv
+secondary_ntest_min,756,,dataset_stats.csv
+secondary_ntest_max,756,,dataset_stats.csv
+decision_rule_primary_lstm,False,"pre-registered rule: margin -1.56 pp vs max(ARIMA, always-up); 0 Holm-significant tickers",directional_accuracy.csv
+decision_rule_primary_patchtst,False,"pre-registered rule: margin -4.50 pp vs max(ARIMA, always-up); 0 Holm-significant tickers",directional_accuracy.csv
+decision_rule_secondary_lstm,False,"pre-registered rule: margin -0.49 pp vs max(ARIMA, always-up); 0 Holm-significant tickers",directional_accuracy.csv
+decision_rule_secondary_patchtst,False,"pre-registered rule: margin -1.47 pp vs max(ARIMA, always-up); 0 Holm-significant tickers",directional_accuracy.csv
+prophet_default_daily_component_max_spread,6.938893903907228e-18,max-min of fitted daily seasonal term over training dates (0 => inert),runs/*.json
+prophet_reconfigured_daily_component_max_spread,1.3877787807814457e-17,max-min of fitted daily seasonal term over training dates (0 => inert),runs/*.json
+prophet_reconfigured_rmse_over_arima_primary,10.646162032703273,decision rule: <= 1.20 reinstates Prophet,prophet_reconfigured_results.csv
+prophet_decision,retain in Appendix C,Appendix C decision rule outcome,prophet_reconfigured_results.csv

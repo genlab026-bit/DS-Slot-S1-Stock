@@ -1,0 +1,20 @@
+{
+  "order": "(3, 1, 2)",
+  "p": 3,
+  "d": 1,
+  "q": 2,
+  "with_intercept": false,
+  "aic_train": -16277.898080799336,
+  "n_train": 3017,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 54.593087596999794,
+  "walk_forward_time_s": 528.1141030500003,
+  "n_updates": 755,
+  "mean_update_time_s": 0.6953605765165498,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[-1.06218, -0.794006, -0.030686, 1.041742, 0.790305, 0.000253]",
+  "ticker": "XOM",
+  "test_window": "primary",
+  "latency_1000_s": 2.2174146309998832
+}

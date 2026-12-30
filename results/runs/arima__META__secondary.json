@@ -1,0 +1,20 @@
+{
+  "order": "(0, 1, 0)",
+  "p": 0,
+  "d": 1,
+  "q": 0,
+  "with_intercept": true,
+  "aic_train": -6652.191410396142,
+  "n_train": 1414,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 1.4146085920001497,
+  "walk_forward_time_s": 203.58397958599926,
+  "n_updates": 756,
+  "mean_update_time_s": 0.26326233881482475,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000905, 0.000547]",
+  "ticker": "META",
+  "test_window": "secondary",
+  "latency_1000_s": 3.6684202429987636
+}

@@ -1,0 +1,16 @@
+# Minimum versions. requirements_lock.txt pins the exact versions behind the reported results.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+pmdarima>=2.0.4
+prophet>=1.1.5
+torch>=2.3
+transformers>=4.40
+optuna>=3.6
+yfinance>=0.2.54
+scikit-learn>=1.4
+pyarrow>=15
+matplotlib>=3.8
+psutil
+pytest

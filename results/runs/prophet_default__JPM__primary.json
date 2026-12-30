@@ -1,0 +1,11 @@
+{
+  "config": "default",
+  "n_refits": 151,
+  "initial_fit_time_s": 1.6288618079997832,
+  "mean_refit_time_s": 1.995117005503322,
+  "walk_forward_time_s": 308.0521184649997,
+  "n_changepoints": 25,
+  "ticker": "JPM",
+  "test_window": "primary",
+  "daily_component_spread": 0.0
+}

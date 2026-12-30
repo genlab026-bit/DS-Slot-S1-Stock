@@ -1,0 +1,11 @@
+{
+  "config": "default",
+  "n_refits": 151,
+  "initial_fit_time_s": 1.6639840659991023,
+  "mean_refit_time_s": 2.4584497957681584,
+  "walk_forward_time_s": 381.6754055199999,
+  "n_changepoints": 25,
+  "ticker": "MSFT",
+  "test_window": "primary",
+  "daily_component_spread": 0.0
+}

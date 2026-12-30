@@ -1,0 +1,13 @@
+item,file,vector,description,source_files,script
+Figure S1,figures/fig01_chronological_split.png,figures/fig01_chronological_split.pdf,Chronological split AAPL,data/processed/AAPL.csv,src/visualization.py
+Figure S2,figures/fig02_lstm_architecture.png,figures/fig02_lstm_architecture.pdf,LSTM architecture,results/tables/lstm_config.csv,src/visualization.py
+Figure S3,figures/fig03_lstm_training_curves.png,figures/fig03_lstm_training_curves.pdf,LSTM training curves,results/tables/optuna_trials.csv,src/visualization.py
+Figure S4,figures/fig04_patchtst_architecture.png,figures/fig04_patchtst_architecture.pdf,PatchTST architecture,results/tables/patchtst_config.csv,src/visualization.py
+Figure 2,figures/fig05_actual_vs_predicted_aapl.png,figures/fig05_actual_vs_predicted_aapl.pdf,Actual vs predicted AAPL,results/all_predictions.parquet,src/visualization.py
+Figure S5,figures/fig06_directional_accuracy_regimes.png,figures/fig06_directional_accuracy_regimes.pdf,DA by regime,results/tables/per_regime_metrics.csv;results/tables/per_regime_per_ticker.csv,src/visualization.py
+Figure S6,figures/fig07_rmse_regimes.png,figures/fig07_rmse_regimes.pdf,RMSE by regime,results/tables/per_regime_metrics.csv;results/tables/overall_metrics.csv,src/visualization.py
+Figure S7,figures/fig08_multi_horizon.png,figures/fig08_multi_horizon.pdf,Multi-horizon,results/tables/multi_horizon_metrics.csv;results/tables/multi_horizon_per_ticker.csv,src/visualization.py
+Figure S8,figures/fig09_exogenous_features.png,figures/fig09_exogenous_features.pdf,Exogenous,results/tables/exogenous_feature_per_ticker.csv,src/visualization.py
+Figure 3,figures/fig10_backtest_equity_curves.png,figures/fig10_backtest_equity_curves.pdf,Equity curves,results/backtests/equity_curve_returns.parquet,src/visualization.py
+Figure S9,figures/fig11_retraining_cadence.png,figures/fig11_retraining_cadence.pdf,Cadence,results/tables/retraining_sensitivity.csv,src/visualization.py
+not in the paper,figures/figS1_forecast_return_distributions.png,figures/figS1_forecast_return_distributions.pdf,Predicted vs realised return distributions,results/all_predictions.parquet,src/visualization.py

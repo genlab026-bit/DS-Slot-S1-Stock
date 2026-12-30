@@ -1,0 +1,20 @@
+{
+  "order": "(2, 1, 0)",
+  "p": 2,
+  "d": 1,
+  "q": 0,
+  "with_intercept": true,
+  "aic_train": -15757.713983788217,
+  "n_train": 3017,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 5.109616273000029,
+  "walk_forward_time_s": 503.1968834579998,
+  "n_updates": 755,
+  "mean_update_time_s": 0.6600284840317799,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000652, -0.083645, 0.063059, 0.000293]",
+  "ticker": "JPM",
+  "test_window": "primary",
+  "latency_1000_s": 6.107021484000143
+}

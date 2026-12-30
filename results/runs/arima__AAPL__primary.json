@@ -1,0 +1,20 @@
+{
+  "order": "(0, 1, 1)",
+  "p": 0,
+  "d": 1,
+  "q": 1,
+  "with_intercept": true,
+  "aic_train": -15611.457588492693,
+  "n_train": 3017,
+  "initial_fit_warnings": 14,
+  "initial_fit_time_s": 8.643655722000005,
+  "walk_forward_time_s": 443.93626982899997,
+  "n_updates": 755,
+  "mean_update_time_s": 0.581081879745698,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000877, -0.034943, 0.000316]",
+  "ticker": "AAPL",
+  "test_window": "primary",
+  "latency_1000_s": 4.0174642329999415
+}

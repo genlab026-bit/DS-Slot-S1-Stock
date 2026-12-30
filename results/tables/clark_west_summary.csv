@@ -1,0 +1,15 @@
+test_window,horizon,model_1,cw_sig_raw,cw_sig_holm,n
+primary,1,arima,2,1,9
+primary,1,lstm,2,0,10
+primary,1,patchtst,2,0,10
+primary,5,arima,7,5,9
+primary,5,lstm,6,3,10
+primary,5,patchtst,4,1,10
+primary,21,arima,8,5,9
+primary,21,lstm,8,3,10
+primary,21,patchtst,7,4,10
+secondary,1,arima,4,0,10
+secondary,1,lstm,1,0,10
+secondary,1,patchtst,7,2,10
+secondary,5,arima,3,1,10
+secondary,21,arima,3,1,10

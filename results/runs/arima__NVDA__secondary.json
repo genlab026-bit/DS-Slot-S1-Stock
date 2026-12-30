@@ -1,0 +1,20 @@
+{
+  "order": "(4, 2, 3)",
+  "p": 4,
+  "d": 2,
+  "q": 3,
+  "with_intercept": true,
+  "aic_train": -8108.451424016526,
+  "n_train": 1761,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 66.08120421700005,
+  "walk_forward_time_s": 1330.0739473999993,
+  "n_updates": 756,
+  "mean_update_time_s": 1.7529033046269327,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[-3e-06, -0.910935, -0.918115, -0.046876, 0.045021, -0.142982, 0.08302, -0.896257, 0.000695]",
+  "ticker": "NVDA",
+  "test_window": "secondary",
+  "latency_1000_s": 4.005739178999647
+}

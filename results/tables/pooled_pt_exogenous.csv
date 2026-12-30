@@ -1,0 +1,6 @@
+experiment,test_window,horizon,model,n_pooled,pooled_dir_acc,pooled_pt_z,pooled_pt_p,pooled_rmse,pooled_mae,label
+exog,primary,1,arima,7480,52.67379679144385,1.7865405473107026,0.07401177814534199,4.585281463655053,2.4322143071143727,descriptive only (cross-sectional dependence ignored)
+exog,primary,1,lstm,7480,52.92780748663102,0.27981970175791215,0.7796158354595912,4.58502845156324,2.4328697820167267,descriptive only (cross-sectional dependence ignored)
+exog,primary,1,lstm_vix,7480,53.15508021390374,0.9349855720695928,0.34979573494878635,4.592755737257558,2.434177146669035,descriptive only (cross-sectional dependence ignored)
+exog,primary,1,lstm_volume,7480,52.700534759358284,0.34405855994762913,0.7308022468299409,4.603225246492692,2.4327453065220292,descriptive only (cross-sectional dependence ignored)
+exog,primary,1,rw,7480,45.81550802139037,,,4.585087378058275,2.434889533430497,descriptive only (cross-sectional dependence ignored)

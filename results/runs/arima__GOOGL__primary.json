@@ -1,0 +1,20 @@
+{
+  "order": "(1, 1, 0)",
+  "p": 1,
+  "d": 1,
+  "q": 0,
+  "with_intercept": true,
+  "aic_train": -16046.564254655064,
+  "n_train": 3017,
+  "initial_fit_warnings": 0,
+  "initial_fit_time_s": 4.581215086000157,
+  "walk_forward_time_s": 421.6482327579997,
+  "n_updates": 755,
+  "mean_update_time_s": 0.5521116384688644,
+  "convergence_warnings": 0,
+  "failed_updates": 0,
+  "final_params": "[0.000834, -0.038848, 0.000301]",
+  "ticker": "GOOGL",
+  "test_window": "primary",
+  "latency_1000_s": 4.896608664999803
+}

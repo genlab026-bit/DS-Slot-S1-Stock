@@ -1,0 +1,11 @@
+{
+  "config": "reconfigured",
+  "n_refits": 151,
+  "initial_fit_time_s": 5.1421161020007276,
+  "mean_refit_time_s": 4.8676869651655625,
+  "walk_forward_time_s": 747.4945662509999,
+  "n_changepoints": 25,
+  "ticker": "AAPL",
+  "test_window": "primary",
+  "daily_component_spread": 8.673617379884035e-19
+}

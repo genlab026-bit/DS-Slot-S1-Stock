@@ -1,0 +1,11 @@
+{
+  "config": "reconfigured",
+  "n_refits": 152,
+  "initial_fit_time_s": 1.5064677259999826,
+  "mean_refit_time_s": 2.16145623933553,
+  "walk_forward_time_s": 336.71602686200004,
+  "n_changepoints": 25,
+  "ticker": "WMT",
+  "test_window": "secondary",
+  "daily_component_spread": 6.938893903907228e-18
+}
